@@ -22,10 +22,12 @@ what's still genuinely open.
    automatically purchase or provision tooling, the content layer is
    TypeScript data files shaped to be CMS-ready rather than connected to a
    live CMS product.
-5. **`https://www.moroccoevents.pro` assumed as the canonical URL** (with
-   `www`). If the apex domain (`moroccoevents.pro` without `www`) is
-   preferred, update `content/business.ts` → `siteUrl` — every canonical
-   tag, sitemap entry, and JSON-LD reference derives from that one value.
+5. **`https://moroccoevents.pro` (apex, no `www`) is the canonical URL**,
+   matching how the site is actually deployed on Hostinger. If you later
+   want `www.moroccoevents.pro` to be canonical instead, update
+   `content/business.ts` → `siteUrl` and set up the domain/redirect on
+   Hostinger — every canonical tag, sitemap entry, and JSON-LD reference
+   derives from that one value.
 6. **No analytics enabled by default**, to avoid shipping a tracking
    decision (and any associated consent obligation) without instruction.
 7. **Legal pages are structural drafts, not final documents.** Given the

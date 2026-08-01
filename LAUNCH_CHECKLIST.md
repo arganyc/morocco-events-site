@@ -11,7 +11,7 @@ DNS at production.
 
 ## DNS & email authentication
 - [ ] A/CNAME records pointed at hosting platform
-- [ ] `www` vs apex canonicalization decided and redirect configured (site currently assumes `https://www.moroccoevents.pro` in `content/business.ts` → `siteUrl`; update if the canonical is the apex domain instead)
+- [x] `www` vs apex canonicalization decided — deployed and live at the apex domain (`https://moroccoevents.pro`, no `www`); `content/business.ts` → `siteUrl` matches. If `www.moroccoevents.pro` should also resolve, add it as a domain alias on Hostinger with a redirect to the apex.
 - [ ] SPF record covering your transactional email sender
 - [ ] DKIM configured for the sending domain
 - [ ] DMARC policy set (start at `p=none` and tighten after monitoring)
