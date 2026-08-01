@@ -16,7 +16,7 @@ export const business = {
   legalName: "Capital Strategy Consulting",
   dba: "Morocco Events",
   domain: "moroccoevents.pro",
-  siteUrl: "https://www.moroccoevents.pro",
+  siteUrl: "https://moroccoevents.pro",
   shortName: "Morocco Events",
   tagline: "Morocco Meetings, Events & Tailor-Made Journeys — Delivered Locally, Supported Internationally",
 
