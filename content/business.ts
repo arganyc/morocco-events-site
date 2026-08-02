@@ -25,8 +25,8 @@ export const business = {
 
   // [VERIFY] Primary contact channels — replace placeholders before launch.
   email: {
-    general: "hello@moroccoevents.pro", // [VERIFY] confirm inbox exists and is monitored
-    proposals: "proposals@moroccoevents.pro", // [VERIFY]
+    general: "admin@moroccoevents.pro",
+    proposals: "info@moroccoevents.pro",
   },
   phone: {
     us: null as string | null, // [VERIFY] U.S. number, if a North American line is authorized

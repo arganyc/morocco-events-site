@@ -25,8 +25,8 @@ Legend:
 | Founding year / years in business | Homepage trust strip, About, Insights timeline pattern | `content/business.ts` → `foundedYear` |
 | Team member names, titles, bios, photos | About page | `app/about/page.tsx` |
 | Office location(s) and address(es) | About, Organization schema, footer | `content/business.ts` → `offices` |
-| Monitored general inbox — confirm `hello@moroccoevents.pro` is real and checked | Contact, RFP notifications | `content/business.ts` → `email.general` |
-| Monitored proposals inbox — confirm `proposals@moroccoevents.pro` | RFP notifications | `content/business.ts` → `email.proposals` |
+| ~~Monitored general inbox~~ — resolved: `admin@moroccoevents.pro` created and SMTP configured | Contact, RFP notifications | `content/business.ts` → `email.general` |
+| ~~Monitored proposals inbox~~ — resolved: `info@moroccoevents.pro` created and SMTP configured | RFP notifications | `content/business.ts` → `email.proposals` |
 | U.S. phone number (if any) | Contact, footer | `content/business.ts` → `phone.us` |
 | Morocco office phone number | Contact, footer | `content/business.ts` → `phone.morocco` |
 | WhatsApp Business number (only if verified/official) | Contact page (not yet built out — add once confirmed) | `content/business.ts` → `whatsapp` |

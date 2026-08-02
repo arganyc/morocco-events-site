@@ -39,20 +39,31 @@ export async function POST(req: NextRequest) {
 
   await saveSubmission({ type: "contact", name, email, company, message });
 
-  await sendMail({
-    to: business.email.general,
-    subject: `New contact form message from ${name}`,
-    text: `Name: ${name}\nEmail: ${email}\nCompany: ${company || "—"}\n\n${message}`,
-    replyTo: email,
-  });
+  // See the equivalent comment in app/api/rfp/route.ts — notification
+  // failures must never fail a request whose core submission already
+  // succeeded and was saved above.
+  const notifications = await Promise.allSettled([
+    sendMail({
+      to: business.email.general,
+      subject: `New contact form message from ${name}`,
+      text: `Name: ${name}\nEmail: ${email}\nCompany: ${company || "—"}\n\n${message}`,
+      replyTo: email,
+    }),
+    sendMail({
+      to: email,
+      subject: "We received your message — Morocco Events",
+      text: `Hi ${name},\n\nThanks for reaching out to Morocco Events. We typically respond within one to two business days.\n\n— Morocco Events`,
+    }),
+    forwardToCrm({ formType: "contact", name, email, company, message, submittedAt: new Date().toISOString() }),
+  ]);
 
-  await sendMail({
-    to: email,
-    subject: "We received your message — Morocco Events",
-    text: `Hi ${name},\n\nThanks for reaching out to Morocco Events. We typically respond within one to two business days.\n\n— Morocco Events`,
+  notifications.forEach((result, i) => {
+    if (result.status === "rejected") {
+      const label = ["internal notification email", "sender acknowledgment email", "CRM webhook"][i];
+      // eslint-disable-next-line no-console
+      console.error(`[contact] ${label} failed`, result.reason);
+    }
   });
-
-  await forwardToCrm({ formType: "contact", name, email, company, message, submittedAt: new Date().toISOString() });
 
   return NextResponse.json({ ok: true });
 }

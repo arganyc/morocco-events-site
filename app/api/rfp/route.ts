@@ -116,20 +116,33 @@ export async function POST(req: NextRequest) {
     uploadedFileName ? `Attachment stored: ${uploadedFileName}` : "No attachment",
   ];
 
-  await sendMail({
-    to: business.email.proposals,
-    subject: `New RFP [${reference}] — ${data.company}`,
-    text: summaryLines.join("\n"),
-    replyTo: data.email,
-  });
+  // Notification failures (SMTP misconfiguration, CRM webhook down, etc.) must
+  // never fail the whole request — the RFP itself is already saved above, and
+  // a broken notification pipe is our problem to fix, not a reason to tell a
+  // genuine prospect their submission failed. Each call is isolated so one
+  // failure doesn't block the others.
+  const notifications = await Promise.allSettled([
+    sendMail({
+      to: business.email.proposals,
+      subject: `New RFP [${reference}] — ${data.company}`,
+      text: summaryLines.join("\n"),
+      replyTo: data.email,
+    }),
+    sendMail({
+      to: data.email,
+      subject: `We received your Morocco Events RFP [${reference}]`,
+      text: `Hi ${data.contactName},\n\nThanks for submitting an RFP to Morocco Events. Your reference number is ${reference}. A member of our team will follow up with a scoped proposal within 24–48 hours.\n\n— Morocco Events`,
+    }),
+    forwardToCrm({ formType: "rfp", reference, ...data, submittedAt: new Date().toISOString() }),
+  ]);
 
-  await sendMail({
-    to: data.email,
-    subject: `We received your Morocco Events RFP [${reference}]`,
-    text: `Hi ${data.contactName},\n\nThanks for submitting an RFP to Morocco Events. Your reference number is ${reference}. A member of our team will follow up with a scoped proposal within 24–48 hours.\n\n— Morocco Events`,
+  notifications.forEach((result, i) => {
+    if (result.status === "rejected") {
+      const label = ["internal notification email", "applicant acknowledgment email", "CRM webhook"][i];
+      // eslint-disable-next-line no-console
+      console.error(`[rfp] ${label} failed for reference ${reference}`, result.reason);
+    }
   });
-
-  await forwardToCrm({ formType: "rfp", reference, ...data, submittedAt: new Date().toISOString() });
 
   return NextResponse.json({ ok: true, reference });
 }
