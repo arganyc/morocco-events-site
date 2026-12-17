@@ -22,15 +22,15 @@ export default function CaseStudiesPage() {
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Case Studies" }]} />
       <PageHero
         eyebrow="Case Studies"
-        title="Case studies available upon request"
-        subtitle="We publish case studies only once the client involved has approved the details for public use — so this page stays empty until that happens, rather than filling it with placeholder projects."
+        title="Case studies"
+        subtitle="Case studies are published only once the client involved has approved the details for public use."
       />
       <section className="mx-auto max-w-content px-5 py-14 lg:px-8">
         {caseStudies.length === 0 ? (
           <div className="rounded border border-dashed border-ink/20 bg-white p-10 text-center">
             <p className="text-ink-soft">
-              No case studies are published yet. Ask us directly for recent program examples and references —
-              use the <a href="/contact" className="text-terracotta underline">contact form</a> or a{" "}
+              No case studies are published yet. To discuss a program, use the{" "}
+              <a href="/contact" className="text-terracotta underline">contact form</a> or a{" "}
               <a href="/request-proposal" className="text-terracotta underline">proposal request</a>.
             </p>
           </div>

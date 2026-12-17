@@ -3,7 +3,6 @@ import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
-import PlaceholderNote from "@/components/PlaceholderNote";
 import { destinations } from "@/content/destinations";
 
 export const metadata: Metadata = {
@@ -28,9 +27,8 @@ export default function WhyMoroccoPage() {
           <div>
             <h2 className="font-display text-xl font-semibold text-ink">Access</h2>
             <p className="mt-3 text-ink-soft">
-              Morocco is one of the shorter long-haul flights from the U.S. East Coast to North Africa, with
-              Casablanca and Marrakech served by international carriers. [VERIFY current route list and flight
-              times from key U.S. origin markets before publishing specific claims.]
+              Casablanca and Marrakech are international gateways. Check current routes and flight times for your
+              origin and exact dates.
             </p>
           </div>
           <div>
@@ -45,26 +43,17 @@ export default function WhyMoroccoPage() {
             <h2 className="font-display text-xl font-semibold text-ink">Seasons</h2>
             <p className="mt-3 text-ink-soft">
               Timing varies significantly by region — desert, coast, and mountain destinations each have distinct
-              seasonal considerations. See each destination page for specifics, and confirm current advisories
-              before publishing firm claims.
+              seasonal considerations. Confirm current conditions and advisories for your exact dates.
             </p>
           </div>
           <div>
             <h2 className="font-display text-xl font-semibold text-ink">Trip combinations</h2>
             <p className="mt-3 text-ink-soft">
-              Because Marrakech sits within an hour of both the Atlas foothills and the Agafay desert, most
+              Because the Atlas foothills and the Agafay desert are both within reach of Marrakech, many
               programs can combine a city base with a landscape excursion without the multi-day travel a genuine
               Sahara program requires.
             </p>
           </div>
-        </div>
-
-        <div className="mt-10">
-          <PlaceholderNote>
-            Tourism statistics, infrastructure updates, and event-driven claims (including anything related to
-            major upcoming international events in Morocco) must be sourced from current, authoritative references
-            before publication — do not publish a specific statistic without a live source check.
-          </PlaceholderNote>
         </div>
 
         <h2 className="mt-14 font-display text-2xl font-semibold text-ink">Explore by destination</h2>

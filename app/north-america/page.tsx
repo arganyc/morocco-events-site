@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
-import PlaceholderNote from "@/components/PlaceholderNote";
 import { business } from "@/content/business";
 
 export const metadata: Metadata = {
@@ -20,7 +19,7 @@ export default function NorthAmericaPage() {
       <PageHero
         eyebrow="North America"
         title="A direct line into the U.S. market"
-        subtitle="This page only displays a named representative once a representation agreement is signed and the details below are confirmed."
+        subtitle="No named North American representative is published here."
       />
       <section className="mx-auto max-w-content px-5 py-14 lg:px-8">
         {rep.authorized ? (
@@ -30,12 +29,10 @@ export default function NorthAmericaPage() {
             <p className="mt-4 text-ink-soft">Based in the {rep.region}.</p>
           </div>
         ) : (
-          <PlaceholderNote>
-            North American representation is not yet authorized for publication. Populate
-            `business.northAmericaRepresentative` in content/business.ts (name, title, email, phone) and set
-            `authorized: true` once the representation agreement is finalized — this page will update
-            automatically.
-          </PlaceholderNote>
+          <p className="max-w-2xl text-ink-soft">
+            North American planners can use the contact form or request a proposal. A named representative will
+            be listed here only if one is confirmed.
+          </p>
         )}
       </section>
       <CtaBand />

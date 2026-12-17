@@ -4,7 +4,6 @@ import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
-import PlaceholderNote from "@/components/PlaceholderNote";
 import BreadcrumbSchema from "@/components/schema/BreadcrumbSchema";
 import { programs, getProgramBySlug } from "@/content/programs";
 import { destinations } from "@/content/destinations";
@@ -82,7 +81,7 @@ export default function ProgramDetailPage({ params }: { params: { slug: string }
           </ul>
 
           <div className="mt-8">
-            <PlaceholderNote>{program.seasonalNotes}</PlaceholderNote>
+            <p className="text-sm text-ink-soft">{program.seasonalNotes}</p>
           </div>
         </div>
 

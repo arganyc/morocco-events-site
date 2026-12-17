@@ -4,7 +4,6 @@ import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
-import PlaceholderNote from "@/components/PlaceholderNote";
 import BreadcrumbSchema from "@/components/schema/BreadcrumbSchema";
 import { destinations, getDestinationBySlug } from "@/content/destinations";
 import { services } from "@/content/services";
@@ -28,7 +27,6 @@ export default function DestinationDetailPage({ params }: { params: { slug: stri
   if (!destination) notFound();
 
   const relatedServices = services.filter((s) => destination.relatedServices.includes(s.slug));
-  const hasVerifyFlag = destination.season.includes("[VERIFY") || destination.gettingThere.includes("[VERIFY");
 
   return (
     <>
@@ -55,14 +53,6 @@ export default function DestinationDetailPage({ params }: { params: { slug: stri
             </div>
           </div>
 
-          {hasVerifyFlag && (
-            <div className="mt-6">
-              <PlaceholderNote>
-                Flight routes, drive times, and seasonal guidance on this page are marked [VERIFY] and must be
-                confirmed against current sources before publishing.
-              </PlaceholderNote>
-            </div>
-          )}
         </div>
 
         <aside className="space-y-6">

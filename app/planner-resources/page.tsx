@@ -9,7 +9,7 @@ import { destinations } from "@/content/destinations";
 
 export const metadata: Metadata = {
   title: "Planner Resources — FAQs, Planning Guide & Destination Comparison",
-  description: "Answers to common planner questions, a destination comparison, and downloadable resources for Morocco meetings and group travel.",
+  description: "Answers to common planner questions and a destination comparison for Morocco meetings and group travel.",
   alternates: { canonical: "/planner-resources" },
 };
 
@@ -59,11 +59,6 @@ export default function PlannerResourcesPage() {
           </div>
         ))}
 
-        <h2 className="mt-14 font-display text-2xl font-semibold text-ink">Downloads</h2>
-        <p className="mt-3 text-ink-soft">
-          A downloadable Morocco planning guide (PDF) is not yet published. Once the content team finalizes it, add
-          it to <code>/public/downloads/</code> and link it here — see CONTENT_REQUIRED.md.
-        </p>
       </section>
       <CtaBand />
     </>
