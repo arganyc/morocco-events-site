@@ -9,7 +9,7 @@ export const services: Service[] = [
       "Reward trips and incentive programs built around Morocco's landscapes, hospitality, and sense of exclusivity.",
     description: [
       "An incentive trip has one job: make top performers feel like the company went further for them than any competitor would. Morocco does that work for you — a desert dinner under the stars or a private riad reception reads as effort, not a line item.",
-      "We design the full arc of the trip, from VIP arrival through the closing gala, and handle every supplier relationship directly so your team has one point of contact instead of a chain of subcontractors.",
+      "We design the full arc of the trip, from VIP arrival through the closing gala, with one point of contact for the program.",
     ],
     capabilities: [
       "Program design and day-by-day itinerary planning",
@@ -28,9 +28,9 @@ export const services: Service[] = [
     name: "Conferences & Congresses",
     audience: "Associations, corporate meeting planners, and congress organizers",
     summary:
-      "Full-scale conference logistics — registration through closing gala — for programs from 150 to 500+ attendees.",
+      "Conference logistics — registration through closing gala — scoped to the verified capacity of the exact venue.",
     description: [
-      "Association congresses and corporate conferences carry a different kind of pressure: hundreds of attendees, a fixed agenda, and no room for logistical surprises. We build the operational backbone — registration, transfers, staging, and translation — so the program runs on schedule.",
+      "Association congresses and corporate conferences carry a different kind of pressure: a fixed agenda, many moving parts, and no room for logistical surprises. We build the operational backbone — registration, transfers, staging, and translation — so the program runs on schedule.",
       "Every conference program is scoped against your actual attendee count and venue requirements; we do not propose capacities we have not verified with a specific property.",
     ],
     capabilities: [
@@ -160,10 +160,9 @@ export const services: Service[] = [
     name: "Transportation & Logistics",
     audience: "All program types requiring ground transport, transfers, or air coordination",
     summary:
-      "The operational layer underneath every program: vetted drivers, fleet coordination, and airport logistics.",
+      "The operational layer underneath every program: ground transport, fleet coordination, and airport logistics.",
     description: [
-      "Every program above depends on this layer working invisibly: vehicles that show up on time, drivers who know the route, and airport logistics that scale from a 10-person retreat to a 500-person conference.",
-      "[VERIFY] Vehicle standards, driver vetting procedures, and fleet size are pending confirmation — see CONTENT_REQUIRED.md before publishing specific claims.",
+      "Every program above depends on this layer working invisibly: vehicles that show up on time, drivers who know the route, and airport logistics scoped to the group and itinerary.",
     ],
     capabilities: [
       "Private and group ground transportation",

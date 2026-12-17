@@ -40,7 +40,7 @@ export const programs: Program[] = [
       "Add wellness programming (yoga, spa, guided walks)",
     ],
     seasonalNotes:
-      "[VERIFY current seasonal guidance for Marrakech and Agafay before publishing specific temperature or timing claims.]",
+      "Confirm seasonal conditions and venue availability for your exact dates before contracting.",
     relatedDestinations: ["marrakech", "agafay-desert"],
     relatedServices: ["executive-retreats-team-building"],
   },
@@ -49,13 +49,13 @@ export const programs: Program[] = [
     code: "Program B",
     name: "Morocco Incentive Program",
     audience: "Incentive houses and corporate sales-recognition teams",
-    groupSize: "50–150 guests",
+    groupSize: "Group size confirmed with the exact venues",
     duration: "5–6 nights",
     route: "Marrakech, Atlas Mountains, optional Casablanca extension",
     objective:
       "Deliver a reward trip that reads as genuinely exclusive — daily activity choices, a full gala production, and a setting few competitors can match.",
     atAGlance: [
-      { label: "Group size", value: "50–150 guests" },
+      { label: "Group size", value: "Confirmed with the exact venues" },
       { label: "Duration", value: "5–6 nights" },
       { label: "Base", value: "Marrakech, with an Atlas Mountains day and optional Casablanca extension" },
       { label: "Signature moment", value: "Gala dinner & awards ceremony" },
@@ -84,7 +84,7 @@ export const programs: Program[] = [
       "Add a CSR or community-engagement activity",
     ],
     seasonalNotes:
-      "[VERIFY current seasonal guidance for Marrakech and the Atlas Mountains before publishing specific claims.]",
+      "Confirm seasonal conditions and venue availability for your exact dates before contracting.",
     relatedDestinations: ["marrakech", "atlas-mountains", "casablanca"],
     relatedServices: ["meetings-incentives"],
   },
@@ -93,13 +93,13 @@ export const programs: Program[] = [
     code: "Program C",
     name: "Conference / Association Program",
     audience: "Associations, corporate conference planners, and congress organizers",
-    groupSize: "150–500+ attendees — [verified venue capacity required before this figure is quoted to a client]",
+    groupSize: "Attendee count subject to verified venue capacity",
     duration: "Scoped to agenda; typically 3–5 nights",
     route: "Hotel or convention venue (Casablanca, Marrakech, or Rabat)",
     objective:
-      "Run the operational backbone of a large conference — registration through closing gala — so the program executes on schedule at scale.",
+      "Run the operational backbone of a conference — registration through closing gala — so the program executes on schedule.",
     atAGlance: [
-      { label: "Group size", value: "150–500+ attendees, subject to verified venue capacity" },
+      { label: "Group size", value: "Subject to verified venue capacity" },
       { label: "Duration", value: "Typically 3–5 nights, scoped to the agenda" },
       { label: "Base", value: "Convention hotel or dedicated venue" },
       { label: "Core deliverable", value: "Registration, transfers, production, and closing gala" },
@@ -127,7 +127,7 @@ export const programs: Program[] = [
       "Add pre- or post-conference tour options for delegates",
     ],
     seasonalNotes:
-      "[VERIFY venue-specific capacity and seasonal availability before publishing or quoting.]",
+      "Confirm seasonal conditions and venue availability for your exact dates before contracting.",
     relatedDestinations: ["casablanca", "marrakech", "rabat"],
     relatedServices: ["conferences-congresses"],
   },

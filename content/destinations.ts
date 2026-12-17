@@ -9,11 +9,11 @@ export const destinations: Destination[] = [
       "The core of Morocco's meetings market — international-standard hotels, riad venues, and the gateway to the desert and Atlas Mountains.",
     description: [
       "Marrakech carries the widest range of venue types of any Moroccan city: international conference hotels, restored palaces, and private riads within the medina walls. For most incentive and conference programs, it is the natural home base.",
-      "The city also functions as a hub — the Agafay desert and Atlas foothills are both under an hour away, making single- and multi-destination programs equally practical.",
+      "The city also functions as a hub — the Agafay desert and Atlas foothills are both within reach, making single- and multi-destination programs equally practical.",
     ],
     bestFor: ["Incentive programs", "Conferences", "Executive retreats", "Destination weddings"],
-    gettingThere: "Marrakech Menara Airport (RAK) receives direct and connecting flights from major U.S. and European gateways. [VERIFY current route list before publishing specific airline claims.]",
-    season: "[VERIFY seasonal guidance — Marrakech summers run hot; spring and autumn are typically favored for outdoor programming, but confirm current advisories before publishing.]",
+    gettingThere: "Marrakech Menara Airport (RAK). Check current routes for your origin and dates.",
+    season: "Confirm current seasonal conditions and advisories for your exact program dates before contracting.",
     relatedServices: ["meetings-incentives", "executive-retreats-team-building", "destination-weddings-celebrations"],
   },
   {
@@ -27,8 +27,8 @@ export const destinations: Destination[] = [
       "Programs based here often pair a Casablanca conference with a Marrakech or coastal extension for delegates staying beyond the core agenda.",
     ],
     bestFor: ["Conferences & congresses", "Corporate events", "Government delegations"],
-    gettingThere: "Mohammed V International Airport (CMN) is Morocco's principal long-haul gateway. [VERIFY current route list before publishing.]",
-    season: "Year-round business destination; [VERIFY specific seasonal notes].",
+    gettingThere: "Mohammed V International Airport (CMN). Check current routes for your origin and dates.",
+    season: "Confirm current seasonal conditions and advisories for your exact program dates before contracting.",
     relatedServices: ["conferences-congresses", "corporate-events-production", "transportation-logistics"],
   },
   {
@@ -42,8 +42,8 @@ export const destinations: Destination[] = [
       "The city is quieter and more formal than Marrakech or Casablanca, with a compact, walkable historic core (the Kasbah of the Udayas and the medina) available for cultural programming around the core agenda.",
     ],
     bestFor: ["Government & institutional programs", "Association congresses"],
-    gettingThere: "Served via Rabat–Salé Airport (RBA) or a short transfer from Casablanca (CMN). [VERIFY current routing.]",
-    season: "[VERIFY seasonal guidance before publishing.]",
+    gettingThere: "Rabat–Salé Airport (RBA), or a transfer from Casablanca (CMN). Check current routing for your dates.",
+    season: "Confirm current seasonal conditions and advisories for your exact program dates before contracting.",
     relatedServices: ["conferences-congresses", "transportation-logistics"],
   },
   {
@@ -58,7 +58,7 @@ export const destinations: Destination[] = [
     ],
     bestFor: ["Tailor-made tours", "University & educational travel", "Heritage-focused groups"],
     gettingThere: "Fès–Saïss Airport (FEZ) or a scenic overland transfer from Casablanca or Rabat.",
-    season: "[VERIFY seasonal guidance before publishing.]",
+    season: "Confirm current seasonal conditions and advisories for your exact program dates before contracting.",
     relatedServices: ["tailor-made-tours", "luxury-group-travel"],
   },
   {
@@ -72,7 +72,7 @@ export const destinations: Destination[] = [
     ],
     bestFor: ["Pre/post-program extensions", "Corporate events & production"],
     gettingThere: "Ibn Battouta Airport (TNG), with additional ferry connections from Spain.",
-    season: "[VERIFY seasonal guidance before publishing.]",
+    season: "Confirm current seasonal conditions and advisories for your exact program dates before contracting.",
     relatedServices: ["corporate-events-production", "tailor-made-tours"],
   },
   {
@@ -85,8 +85,8 @@ export const destinations: Destination[] = [
       "Essaouira's UNESCO-listed medina, Atlantic light, and slower pace make it a favored extension for groups wanting a wellness, culinary, or leisure add-on after a Marrakech-based program. It is also a popular choice for smaller destination weddings seeking a coastal setting.",
     ],
     bestFor: ["Wellness & leisure extensions", "Smaller destination weddings", "Luxury group travel"],
-    gettingThere: "Essaouira–Mogador Airport (SOU), or roughly a 2.5-hour overland transfer from Marrakech. [VERIFY drive time before publishing.]",
-    season: "[VERIFY seasonal guidance — coastal winds are a known factor; confirm current advisories.]",
+    gettingThere: "Essaouira–Mogador Airport (SOU), or an overland transfer from Marrakech. Confirm the transfer time for your exact route.",
+    season: "Confirm current seasonal conditions, including coastal weather, and advisories for your exact program dates.",
     relatedServices: ["luxury-group-travel", "destination-weddings-celebrations"],
   },
   {
@@ -94,13 +94,13 @@ export const destinations: Destination[] = [
     name: "Agadir",
     region: "Southern Coast",
     summary:
-      "A resort-style beach destination with expanding convention infrastructure.",
+      "A resort-style beach destination.",
     description: [
-      "Agadir offers Morocco's most resort-oriented beachfront, with large hotel properties suited to incentive groups wanting a beach-based program. [VERIFY current and planned convention-center capacity before publishing specific figures — infrastructure in this region is actively expanding.]",
+      "Agadir offers Morocco's most resort-oriented beachfront, with large hotel properties suited to incentive groups wanting a beach-based program.",
     ],
-    bestFor: ["Beach-based incentive programs", "Large-scale conferences (subject to verified venue capacity)"],
+    bestFor: ["Beach-based incentive programs", "Conferences (subject to verified venue capacity)"],
     gettingThere: "Al Massira Airport (AGA).",
-    season: "[VERIFY seasonal guidance before publishing.]",
+    season: "Confirm current seasonal conditions and advisories for your exact program dates before contracting.",
     relatedServices: ["meetings-incentives", "conferences-congresses"],
   },
   {
@@ -110,11 +110,11 @@ export const destinations: Destination[] = [
     summary:
       "Berber villages, high-altitude terrain, and team-building landscapes within reach of Marrakech.",
     description: [
-      "The Atlas foothills, roughly 45–90 minutes from Marrakech depending on the valley, offer hiking, village visits, and team-building terrain that contrasts sharply with the city and desert legs of a program. [VERIFY drive times for specific valleys before publishing.]",
+      "The Atlas foothills, within reach of Marrakech depending on the valley, offer hiking, village visits, and team-building terrain that contrasts sharply with the city and desert legs of a program.",
     ],
     bestFor: ["Team-building days", "Executive retreat excursions"],
     gettingThere: "Overland transfer from Marrakech; no direct commercial airport.",
-    season: "[VERIFY seasonal guidance — mountain routes can be affected by winter weather.]",
+    season: "Confirm current mountain-route conditions and advisories for your exact program dates.",
     relatedServices: ["executive-retreats-team-building"],
   },
   {
@@ -122,14 +122,14 @@ export const destinations: Destination[] = [
     name: "Agafay Desert",
     region: "Near Marrakech",
     summary:
-      "A rocky desert landscape roughly 45 minutes from Marrakech — Morocco Events' signature closing-night setting.",
+      "A rocky desert landscape within reach of Marrakech — a closing-night setting.",
     description: [
       "Agafay's proximity to Marrakech makes it uniquely practical among desert destinations: guests can experience a private dinner under the stars, a desert camp evening, or team-building activities without the multi-day travel the Sahara requires.",
-      "It scales from an intimate 15-person dinner to a full incentive-group takeover with staging and production.",
+      "Program formats and group sizes should be confirmed with the exact venue before contracting.",
     ],
     bestFor: ["Closing-night dinners", "Team building", "Incentive program evenings"],
-    gettingThere: "Roughly 45 minutes by road from Marrakech. [VERIFY exact drive time before publishing.]",
-    season: "Accessible year-round; [VERIFY seasonal temperature guidance before publishing].",
+    gettingThere: "By road from Marrakech. Confirm the transfer time for your exact venue.",
+    season: "Confirm current seasonal conditions and advisories for your exact program dates before contracting.",
     relatedServices: ["meetings-incentives", "executive-retreats-team-building"],
   },
   {
@@ -142,8 +142,8 @@ export const destinations: Destination[] = [
       "Unlike Agafay, a genuine Sahara program (Merzouga or Zagora) requires a multi-day overland journey or a domestic flight connection. It suits smaller groups and tailor-made itineraries with the flexibility to build in the extra travel time, rather than large conference groups on a tight schedule.",
     ],
     bestFor: ["Tailor-made tours", "Luxury group travel", "Small-group incentive extensions"],
-    gettingThere: "Multi-day overland journey from Marrakech, or a domestic flight connection where available. [VERIFY current routing and drive times.]",
-    season: "[VERIFY seasonal guidance — desert temperature swings are significant; confirm current advisories.]",
+    gettingThere: "Multi-day overland journey from Marrakech, or a domestic flight connection where available. Check current routing for your dates.",
+    season: "Confirm current desert conditions and advisories for your exact program dates before contracting.",
     relatedServices: ["luxury-group-travel", "tailor-made-tours"],
   },
 ];

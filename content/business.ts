@@ -55,7 +55,7 @@ export const business = {
   },
 
   legal: {
-    entityType: "[VERIFY entity type, e.g. SARL / LLC]",
+    entityType: null as string | null, // confirmed entity type only
     registrationNumber: null as string | null,
     vatNumber: null as string | null,
   },

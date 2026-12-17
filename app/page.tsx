@@ -7,7 +7,6 @@ import ServiceCard from "@/components/ServiceCard";
 import DestinationCard from "@/components/DestinationCard";
 import ProgramCard from "@/components/ProgramCard";
 import TrustStrip from "@/components/TrustStrip";
-import PlaceholderNote from "@/components/PlaceholderNote";
 import { services } from "@/content/services";
 import { destinations } from "@/content/destinations";
 import { programs } from "@/content/programs";
@@ -53,14 +52,6 @@ export default function HomePage() {
             { label: "U.S. representation", value: business.northAmericaRepresentative.authorized ? "Available" : null },
           ]}
         />
-        {!business.foundedYear && (
-          <div className="mt-4">
-            <PlaceholderNote>
-              Trust-strip figures (years in business, client markets, affiliations) display only once verified —
-              see CONTENT_REQUIRED.md.
-            </PlaceholderNote>
-          </div>
-        )}
       </section>
 
       <section className="mx-auto max-w-content px-5 pb-16 lg:px-8">
@@ -90,8 +81,8 @@ export default function HomePage() {
                 One accountable partner, start to finish
               </h2>
               <p className="mt-4 text-ink-soft">
-                We design the program, contract the venues and vendors, and manage delivery on the ground — a
-                single point of accountability instead of a chain of subcontracted agencies.
+                We design the program and coordinate venues, vendors, and delivery on the ground, with a single
+                point of contact.
               </p>
               <Link href="/about" className="mt-4 inline-block text-sm font-semibold text-terracotta">
                 About Morocco Events →
@@ -121,7 +112,7 @@ export default function HomePage() {
       <section className="border-y border-ink/10 bg-midnight py-16 text-sand lg:py-20">
         <div className="mx-auto max-w-content px-5 lg:px-8">
           <p className="font-mono text-xs uppercase tracking-widest text-brass-soft">Destinations</p>
-          <h2 className="mt-2 font-display text-3xl font-semibold">Six regions, one operating partner</h2>
+          <h2 className="mt-2 font-display text-3xl font-semibold">Ten regions, one operating partner</h2>
           <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {destinations.slice(0, 6).map((d) => (
               <Link
@@ -145,8 +136,7 @@ export default function HomePage() {
         <p className="font-mono text-xs uppercase tracking-widest text-terracotta">Sample Programs</p>
         <h2 className="mt-2 font-display text-3xl font-semibold text-ink">Three starting points</h2>
         <p className="mt-3 max-w-2xl text-ink-soft">
-          Every program is customized — these outline the shape of what&apos;s possible. Figures shown are illustrative
-          planning ranges, not quotes.
+          Every program is customized — these outline the shape of what&apos;s possible. These are illustrative outlines, not quotes.
         </p>
         <div className="mt-8 grid gap-5 md:grid-cols-3">
           {programs.map((p) => (
@@ -189,7 +179,7 @@ export default function HomePage() {
         <div className="mt-6 rounded border border-dashed border-ink/20 bg-white p-8 text-center">
           <p className="text-ink-soft">
             Case studies and client testimonials are added only once approved for publication by the client
-            involved. Ask us for references and recent program examples directly.
+            involved.
           </p>
           <Link href="/case-studies" className="mt-4 inline-block text-sm font-semibold text-terracotta">
             View case studies →
@@ -204,8 +194,8 @@ export default function HomePage() {
               <p className="font-mono text-xs uppercase tracking-widest text-terracotta">Trust & Safety</p>
               <h2 className="mt-2 font-display text-2xl font-semibold text-ink">Risk management & local support</h2>
               <p className="mt-3 text-ink-soft">
-                Every program is planned with documented risk-management practices and a local point of contact for
-                the duration of the group&apos;s stay.
+                What to verify about registration, insurance, transport, emergency support, and payment terms
+                before contracting a program.
               </p>
               <Link href="/safety-risk-management" className="mt-3 inline-block text-sm font-semibold text-terracotta">
                 Safety & risk management →
@@ -215,8 +205,7 @@ export default function HomePage() {
               <p className="font-mono text-xs uppercase tracking-widest text-terracotta">Sustainability</p>
               <h2 className="mt-2 font-display text-2xl font-semibold text-ink">Responsible group travel</h2>
               <p className="mt-3 text-ink-soft">
-                We prioritize locally owned properties and vendors and document specific practices — not generic
-                claims — on our sustainability page.
+                Specific, verifiable practices only — no generic sustainability claims.
               </p>
               <Link href="/sustainability" className="mt-3 inline-block text-sm font-semibold text-terracotta">
                 Sustainability →
