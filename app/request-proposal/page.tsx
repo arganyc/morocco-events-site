@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import RfpForm from "@/components/rfp/RfpForm";
@@ -8,9 +9,12 @@ import { getDestinationBySlug } from "@/content/destinations";
 import { getProgramBySlug } from "@/content/programs";
 
 export const metadata: Metadata = {
-  title: "Request a Proposal",
-  description: "Tell us about your Morocco program and we'll follow up with a scoped proposal within 24–48 hours.",
-  alternates: { canonical: "/request-proposal" },
+  ...pageMetadata({
+    title: "Request a Proposal",
+    description:
+      "Tell us about your Morocco program and we'll follow up with a scoped proposal within 24–48 hours.",
+    path: "/request-proposal",
+  }),
   robots: { index: true, follow: true },
 };
 

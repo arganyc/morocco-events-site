@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Accordion from "@/components/Accordion";
@@ -8,9 +9,12 @@ import { faqs } from "@/content/faqs";
 import { destinations } from "@/content/destinations";
 
 export const metadata: Metadata = {
-  title: "Planner Resources — FAQs, Planning Guide & Destination Comparison",
-  description: "Answers to common planner questions and a destination comparison for Morocco meetings and group travel.",
-  alternates: { canonical: "/planner-resources" },
+  ...pageMetadata({
+    title: "Planner FAQs & Destination Comparison",
+    description:
+      "Answers to common planner questions and a side-by-side destination comparison for Morocco meetings, incentives and group travel.",
+    path: "/planner-resources",
+  }),
 };
 
 const categories = Array.from(new Set(faqs.map((f) => f.category)));

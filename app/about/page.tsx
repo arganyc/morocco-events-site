@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
 import { business } from "@/content/business";
 
 export const metadata: Metadata = {
-  title: "About Morocco Events",
-  description: "Morocco Events is the in-country partner for meetings, incentives, conferences, and tailor-made travel across Morocco.",
-  alternates: { canonical: "/about" },
+  ...pageMetadata({
+    title: "About Morocco Events",
+    description:
+      "Morocco Events is the in-country partner for meetings, incentives, conferences, and tailor-made travel across Morocco.",
+    path: "/about",
+  }),
 };
 
 export default function AboutPage() {

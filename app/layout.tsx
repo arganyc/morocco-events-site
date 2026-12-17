@@ -16,14 +16,11 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: business.shortName,
-    url: business.siteUrl,
-    title: business.tagline,
-    description:
-      "One experienced local partner for program design, venues, accommodation, transportation, production, activities, guest services, and on-site delivery throughout Morocco.",
+    images: [{ url: "/og-default.png", width: 1200, height: 630, alt: business.shortName }],
   },
   twitter: {
     card: "summary_large_image",
-    title: business.tagline,
+    images: ["/og-default.png"],
   },
   alternates: {
     canonical: "/",
