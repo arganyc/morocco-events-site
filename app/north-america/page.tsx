@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
 import { business } from "@/content/business";
 
 export const metadata: Metadata = {
-  title: "North American Representation",
-  description: "U.S. and North American point of contact for Morocco Events, when authorized.",
-  alternates: { canonical: "/north-america" },
+  ...pageMetadata({
+    title: "North American Representation",
+    description:
+      "U.S. and North American point of contact for Morocco Events, when authorized.",
+    path: "/north-america",
+  }),
 };
 
 export default function NorthAmericaPage() {

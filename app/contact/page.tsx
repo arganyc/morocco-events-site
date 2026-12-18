@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ContactForm from "@/components/ContactForm";
 import { business } from "@/content/business";
 
 export const metadata: Metadata = {
-  title: "Contact Morocco Events",
-  description: "Get in touch with the Morocco Events team for a quick question or to start planning your program.",
-  alternates: { canonical: "/contact" },
+  ...pageMetadata({
+    title: "Contact Morocco Events",
+    description:
+      "Get in touch with the Morocco Events team for a quick question or to start planning your program.",
+    path: "/contact",
+  }),
 };
 
 export default function ContactPage() {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import Hero from "@/components/Hero";
 import CtaBand from "@/components/CtaBand";
@@ -13,10 +14,12 @@ import { programs } from "@/content/programs";
 import { business } from "@/content/business";
 
 export const metadata: Metadata = {
-  title: `${business.shortName} — Morocco Meetings, Events & Tailor-Made Journeys`,
-  description:
-    "Morocco Events designs and operates meetings, incentives, conferences, executive retreats, destination weddings, and tailor-made journeys across Morocco, with dedicated support for U.S. and North American planners.",
-  alternates: { canonical: "/" },
+  ...pageMetadata({
+    title: "Morocco Meetings, Incentives & Events",
+    description:
+      "Morocco Events runs meetings, incentives, conferences, retreats, weddings and tailor-made group travel across Morocco for U.S. and international planners.",
+    path: "/",
+  }),
 };
 
 const process = [

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ServiceCard from "@/components/ServiceCard";
@@ -6,10 +7,12 @@ import CtaBand from "@/components/CtaBand";
 import { services } from "@/content/services";
 
 export const metadata: Metadata = {
-  title: "Services — Morocco Event Production, MICE & Tailor-Made Travel",
-  description:
-    "Meetings and incentives, conferences and congresses, corporate event production, executive retreats, destination weddings, luxury group travel, tailor-made tours, and transportation — all delivered in Morocco.",
-  alternates: { canonical: "/services" },
+  ...pageMetadata({
+    title: "Morocco Event, MICE & Group Travel Services",
+    description:
+      "Meetings and incentives, conferences, event production, executive retreats, destination weddings, group travel, tailor-made tours and transportation in Morocco.",
+    path: "/services",
+  }),
 };
 
 export default function ServicesPage() {

@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
 
 export const metadata: Metadata = {
-  title: "Sustainability",
-  description: "Morocco Events' approach to responsible group travel — specific, verifiable practices only.",
-  alternates: { canonical: "/sustainability" },
+  ...pageMetadata({
+    title: "Sustainability",
+    description:
+      "Morocco Events' approach to responsible group travel — specific, verifiable practices only.",
+    path: "/sustainability",
+  }),
 };
 
 export default function SustainabilityPage() {

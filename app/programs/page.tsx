@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ProgramCard from "@/components/ProgramCard";
@@ -6,10 +7,12 @@ import CtaBand from "@/components/CtaBand";
 import { programs } from "@/content/programs";
 
 export const metadata: Metadata = {
-  title: "Sample Programs — Executive Retreats, Incentives & Conferences in Morocco",
-  description:
-    "Three starting-point programs for executive retreats, incentive trips, and association conferences in Morocco. Every program is fully customized to your group.",
-  alternates: { canonical: "/programs" },
+  ...pageMetadata({
+    title: "Sample Morocco Event Programs",
+    description:
+      "Three starting-point programs for executive retreats, incentive trips, and association conferences in Morocco. Every program is fully customized to your group.",
+    path: "/programs",
+  }),
 };
 
 export default function ProgramsPage() {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import DestinationCard from "@/components/DestinationCard";
@@ -6,10 +7,12 @@ import CtaBand from "@/components/CtaBand";
 import { destinations } from "@/content/destinations";
 
 export const metadata: Metadata = {
-  title: "Destinations — Morocco Venues, Cities & Regions",
-  description:
-    "Marrakech, Casablanca, Rabat, Fez, Tangier, Essaouira, Agadir, the Atlas Mountains, Agafay, and the Sahara — every region Morocco Events operates in directly.",
-  alternates: { canonical: "/destinations" },
+  ...pageMetadata({
+    title: "Morocco Destinations, Cities & Regions",
+    description:
+      "Marrakech, Casablanca, Rabat, Fez, Tangier, Essaouira, Agadir, the Atlas Mountains, Agafay, and the Sahara — every region Morocco Events operates in directly.",
+    path: "/destinations",
+  }),
 };
 
 export default function DestinationsPage() {

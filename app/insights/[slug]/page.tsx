@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -10,6 +11,15 @@ import FAQSchema from "@/components/schema/FAQSchema";
 import { insightArticles, getInsightBySlug } from "@/content/insights";
 import { business } from "@/content/business";
 
+function formatDate(iso: string): string {
+  return new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+}
+
 export function generateStaticParams() {
   return insightArticles.map((a) => ({ slug: a.slug }));
 }
@@ -17,18 +27,14 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const article = getInsightBySlug(params.slug);
   if (!article) return {};
-  return {
-    title: article.title,
+  return pageMetadata({
+    title: article.seoTitle || article.title,
     description: article.excerpt,
-    alternates: { canonical: `/insights/${article.slug}` },
-    openGraph: {
-      type: "article",
-      publishedTime: article.publishedAt,
-      ...(article.heroImage
-        ? { images: [{ url: article.heroImage, alt: article.heroAlt || article.title }] }
-        : {}),
-    },
-  };
+    path: `/insights/${article.slug}`,
+    image: article.heroImage,
+    imageAlt: article.heroAlt,
+    publishedTime: article.publishedAt,
+  });
 }
 
 export default function InsightArticlePage({ params }: { params: { slug: string } }) {
@@ -40,7 +46,11 @@ export default function InsightArticlePage({ params }: { params: { slug: string 
     "@type": "Article",
     headline: article.title,
     datePublished: article.publishedAt,
-    author: { "@type": "Organization", name: business.shortName },
+    description: article.excerpt,
+    dateModified: article.updatedAt || article.publishedAt,
+    mainEntityOfPage: `${business.siteUrl}/insights/${article.slug}`,
+    author: { "@type": "Organization", name: business.shortName, url: business.siteUrl },
+    publisher: { "@type": "Organization", name: business.shortName, url: business.siteUrl },
     ...(article.heroImage ? { image: `${business.siteUrl}${article.heroImage}` } : {}),
   };
 
@@ -52,6 +62,15 @@ export default function InsightArticlePage({ params }: { params: { slug: string 
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Insights", href: "/insights" }, { label: article.title }]} />
       <PageHero eyebrow={article.category} title={article.title} subtitle={article.excerpt} />
       <article className="mx-auto max-w-2xl px-5 py-14 lg:px-8">
+        <p className="mb-8 text-xs uppercase tracking-widest text-ink-soft">
+          {business.shortName} editorial team · Published{" "}
+          <time dateTime={article.publishedAt}>{formatDate(article.publishedAt)}</time>
+          {article.updatedAt && article.updatedAt !== article.publishedAt && (
+            <>
+              {" "}· Updated <time dateTime={article.updatedAt}>{formatDate(article.updatedAt)}</time>
+            </>
+          )}
+        </p>
         {article.heroImage && (
           <figure className="mb-10">
             <Image
@@ -62,7 +81,7 @@ export default function InsightArticlePage({ params }: { params: { slug: string 
               className="h-auto w-full rounded"
             />
             <figcaption className="mt-2 text-xs text-ink-soft">
-              Illustrative illustration — not a real venue or program.
+              {article.heroCaption || "Illustration only, not a real venue or program."}
             </figcaption>
           </figure>
         )}
@@ -108,7 +127,7 @@ export default function InsightArticlePage({ params }: { params: { slug: string 
             <ul className="space-y-2">
               {article.sources.map((source) => (
                 <li key={source.href}>
-                  <a href={source.href} className="text-sm text-terracotta hover:underline">
+                  <a href={source.href} className="text-sm text-terracotta hover:underline" target="_blank" rel="noopener noreferrer">
                     {source.label}
                   </a>
                 </li>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -6,9 +7,12 @@ import CtaBand from "@/components/CtaBand";
 import { insightArticles } from "@/content/insights";
 
 export const metadata: Metadata = {
-  title: "Insights — Morocco Meetings & Travel Planning",
-  description: "Planning guides and practical advice for evaluating and booking Morocco meetings, incentives, and group travel.",
-  alternates: { canonical: "/insights" },
+  ...pageMetadata({
+    title: "Morocco Meeting Planning Guides & Insights",
+    description:
+      "Planning guides and practical advice for evaluating and booking Morocco meetings, incentives, and group travel.",
+    path: "/insights",
+  }),
 };
 
 export default function InsightsPage() {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
@@ -15,11 +16,11 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const destination = getDestinationBySlug(params.slug);
   if (!destination) return {};
-  return {
-    title: `${destination.name} — Morocco Meetings & Event Venues`,
+  return pageMetadata({
+    title: `${destination.name} Meetings & Event Venues`,
     description: destination.summary,
-    alternates: { canonical: `/destinations/${destination.slug}` },
-  };
+    path: `/destinations/${destination.slug}`,
+  });
 }
 
 export default function DestinationDetailPage({ params }: { params: { slug: string } }) {

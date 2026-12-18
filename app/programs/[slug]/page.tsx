@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
@@ -16,11 +17,11 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const program = getProgramBySlug(params.slug);
   if (!program) return {};
-  return {
-    title: `${program.name} — Sample Morocco Program`,
+  return pageMetadata({
+    title: `${program.name}: Sample Program`,
     description: program.objective,
-    alternates: { canonical: `/programs/${program.slug}` },
-  };
+    path: `/programs/${program.slug}`,
+  });
 }
 
 export default function ProgramDetailPage({ params }: { params: { slug: string } }) {

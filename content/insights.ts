@@ -1,12 +1,16 @@
 export type InsightArticle = {
   slug: string;
   title: string;
+  /** Title tag text when the full title is too long; the brand is added only if it fits in 60 characters. */
+  seoTitle?: string;
   category: string;
   excerpt: string;
   publishedAt: string; // ISO date — update when real publish dates are set
+  updatedAt?: string;
   body: string[];
   heroImage?: string;
   heroAlt?: string;
+  heroCaption?: string;
   sections?: { heading: string; paragraphs: string[] }[];
   faqs?: { question: string; answer: string }[];
   internalLinks?: { label: string; href: string }[];
@@ -23,10 +27,11 @@ export const insightArticles: InsightArticle[] = [
   {
     slug: "how-to-evaluate-a-morocco-dmc",
     title: "How to Evaluate a Morocco DMC: Questions to Ask Before You Book",
+    seoTitle: "How to Evaluate a Morocco DMC",
     category: "Planning guides",
     excerpt:
       "A practical checklist for vetting a destination management company in Morocco — insurance, references, response time, and operational depth.",
-    publishedAt: "2026-01-01",
+    publishedAt: "2026-08-01",
     body: [
       "Choosing a destination management company from abroad is inherently harder than choosing a local vendor — you can't easily visit the office or ask a colleague for a reference. That makes the vetting questions you ask upfront more important than they would be for a domestic booking.",
       "Start with operational depth: does the company contract directly with hotels, transport, and production vendors, or subcontract through another agency? Direct contracting usually means faster proposal turnaround and clearer accountability if something goes wrong on the ground.",
@@ -38,10 +43,11 @@ export const insightArticles: InsightArticle[] = [
   {
     slug: "morocco-incentive-trip-planning-timeline",
     title: "A Realistic Planning Timeline for a Morocco Incentive Trip",
+    seoTitle: "Morocco Incentive Trip Planning Timeline",
     category: "Planning guides",
     excerpt:
       "How far in advance to start planning a 50–150 person incentive program in Morocco, and what happens at each stage.",
-    publishedAt: "2026-01-01",
+    publishedAt: "2026-08-01",
     body: [
       "Incentive programs of 50–150 guests generally benefit from a longer runway than a domestic program of the same size, mainly because of hotel room-block negotiation and international group air coordination.",
       "A workable timeline starts with a destination and rough date range roughly nine to twelve months out, allowing time for a detailed proposal, a site inspection if the budget allows it, and contracting with hotels before their group inventory fills for peak season.",
@@ -129,6 +135,7 @@ export const insightArticles: InsightArticle[] = [
   {
     slug: "accessible-and-inclusive-group-travel-morocco",
     title: "Accessible and Inclusive Group Travel in Morocco: A Planner's Checklist",
+    seoTitle: "Accessible Group Travel in Morocco: Checklist",
     category: "Planning guides",
     excerpt: "How to plan accessibility, dietary and religious requirements for a Morocco group by verifying each property and route, not assuming.",
     publishedAt: "2026-12-16",
@@ -205,6 +212,7 @@ export const insightArticles: InsightArticle[] = [
   {
     slug: "educational-and-alumni-travel-morocco-planning",
     title: "Educational and Alumni Travel in Morocco: How to Plan a Study Program",
+    seoTitle: "Planning Educational Travel in Morocco",
     category: "Planning guides",
     excerpt: "A planning framework for university, alumni and nonprofit groups in Morocco: academic framing, heritage routing, pacing and group care.",
     publishedAt: "2026-12-16",
@@ -278,6 +286,391 @@ export const insightArticles: InsightArticle[] = [
       { label: "UNESCO World Heritage Centre, Medina of Fez", href: "https://whc.unesco.org/en/list/170" },
       { label: "UNESCO World Heritage Centre, Morocco", href: "https://whc.unesco.org/en/statesparties/ma" },
       { label: "U.S. Department of State, Morocco Travel Advisory", href: "https://travel.state.gov/en/international-travel/travel-advisories/morocco.html" },
+    ],
+  },
+  {
+    slug: "morocco-entry-requirements-us-group-travelers",
+    title: "Morocco Entry Requirements for U.S. Group Travelers: A Planner's Checklist",
+    seoTitle: "Morocco Entry Requirements for U.S. Groups",
+    category: "Planning guides",
+    excerpt: "Passport validity, visa-free stays, vaccinations and currency rules for U.S. citizens entering Morocco, turned into a checklist for group planners.",
+    publishedAt: "2026-12-17",
+    body: [],
+    heroImage: "/insights/morocco-entry-requirements-us-group-travelers.webp",
+    heroAlt: "Checklist graphic of Morocco entry requirements for U.S. travelers: passport validity, blank pages, visa, vaccinations and currency",
+    heroCaption: "Summary of the U.S. Department of State's Morocco entry guidance as of December 2026. Recheck before travel.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "U.S. citizens do not need a visa to visit Morocco for 90 days or less. According to the U.S. Department of State, each traveler needs a passport with at least six months' validity at the time of entry and one blank page available per entry stamp. No vaccinations are required for entry. Morocco's currency is closed, so dirhams are obtained after arrival and cannot be taken out of the country. Entry rules can change, so recheck the official page close to departure and before you send final instructions to attendees.",
+        ],
+      },
+      {
+        heading: "Passports: check every attendee, early",
+        paragraphs: [
+          "The six-month rule is counted from the date of entry, not the date of booking. For a group, the practical risk is one attendee whose passport expires a few months after the program, or a passport that is nearly full. Collect passport expiry dates with your registration data and flag anyone below the threshold early enough to renew. Ask attendees to confirm they have blank pages, since a missing page is just as disruptive at the border as an expired document.",
+          "Attendees who are not U.S. citizens follow the rules for their own nationality. Mixed-nationality groups, which are common for multinational companies and associations, should be checked traveler by traveler against the official guidance for each passport.",
+        ],
+      },
+      {
+        heading: "Visa-free stays and the 90-day limit",
+        paragraphs: [
+          "For U.S. citizens, the State Department states that no visa is required for visits of 90 days or less. Very few meetings or incentive programs come close to that limit, but extended stays for staff, production crews or attendees adding long personal trips should be checked. The State Department warns that travelers who stay longer without requesting an extension must appear before a judge before departing.",
+          "Business visitors attending a meeting fall within ordinary travel for most programs. If any participant will be working in Morocco, for example as paid local staff or a contracted performer, take advice on the right status rather than assuming visitor rules apply.",
+        ],
+      },
+      {
+        heading: "Health requirements",
+        paragraphs: [
+          "No vaccinations are required to enter Morocco, according to the State Department. Attendees should still follow the routine travel-health advice their own doctors give them. For group programs, the more useful planning step is a confidential way for attendees to share medical, mobility or dietary needs that affect transport, rooms, meals and activities.",
+        ],
+      },
+      {
+        heading: "Currency rules that affect attendees",
+        paragraphs: [
+          "The Moroccan dirham is a closed currency. Travelers exchange money after arrival and change remaining dirhams back before leaving, because exporting dirhams is prohibited. The State Department adds that foreign currency equivalent to 15,000 dirhams or more must be declared on arrival. Tell attendees to expect to exchange money or use cards and ATMs in Morocco, and to keep exchange receipts in case they want to convert dirhams back on departure.",
+        ],
+      },
+      {
+        heading: "Duty of care: what to read before you brief attendees",
+        paragraphs: [
+          "Read the full country page and the current travel advisory, not just the entry section. In December 2026 the State Department rated Morocco Level 2, Exercise Increased Caution, with terrorism as the stated risk indicator. The same page notes that accessibility is generally limited outside newer infrastructure, and that some laws differ from U.S. law, including the criminalization of same-sex relations. Planners can use this information to brief attendees respectfully and to plan accessible, inclusive arrangements property by property.",
+          "Encourage U.S. attendees to enroll in the State Department's Smart Traveler Enrollment Program (STEP), and keep a list of emergency contacts and the nearest U.S. consulate or embassy in your program documents.",
+        ],
+      },
+      {
+        heading: "A pre-departure checklist for planners",
+        paragraphs: [
+          "Collect passport expiry dates and nationalities at registration. Flag anyone whose passport would have less than six months' validity on arrival. Confirm blank pages. Check visa rules for every non-U.S. passport in the group. Share currency guidance and the advisory link in the joining instructions. Recheck the official pages two to four weeks before departure and again in the final week, because government guidance can change without notice.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "Do U.S. citizens need a visa for Morocco?", answer: "Not for visits of 90 days or less, according to the U.S. Department of State. Longer stays need an extension." },
+      { question: "How long must a U.S. passport be valid to enter Morocco?", answer: "At least six months from the date of entry, with one blank page available per entry stamp." },
+      { question: "Are any vaccinations required to enter Morocco?", answer: "No vaccinations are required for entry, according to the State Department. Attendees should follow their own doctor's routine travel-health advice." },
+      { question: "Can attendees bring Moroccan dirhams home?", answer: "No. The dirham is a closed currency and exporting it is prohibited, so attendees should exchange leftover dirhams before departure." },
+    ],
+    internalLinks: [
+      { label: "Accessible and Inclusive Group Travel in Morocco", href: "/insights/accessible-and-inclusive-group-travel-morocco" },
+      { label: "Getting a Group from North America to Morocco", href: "/insights/group-air-travel-north-america-to-morocco" },
+      { label: "Safety & Risk Management", href: "/safety-risk-management" },
+      { label: "Planner Resources", href: "/planner-resources" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "U.S. Department of State, Morocco International Travel Information", href: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Morocco.html" },
+      { label: "U.S. Department of State, Morocco Travel Advisory", href: "https://travel.state.gov/en/international-travel/travel-advisories/morocco.html" },
+    ],
+  },
+  {
+    slug: "planning-corporate-events-morocco-ramadan",
+    title: "Planning a Corporate Event in Morocco During Ramadan",
+    seoTitle: "Corporate Events in Morocco During Ramadan",
+    category: "Planning guides",
+    excerpt: "Expected Ramadan 2027 dates, how Morocco confirms them, and how to schedule meetings, meals and activities respectfully during the holy month.",
+    publishedAt: "2026-12-17",
+    body: [],
+    heroImage: "/insights/planning-corporate-events-morocco-ramadan.webp",
+    heroAlt: "Timeline graphic showing Ramadan 2027 expected to start about February 8 and Eid al-Fitr about March 10",
+    heroCaption: "Expected dates from published astronomical forecasts. Morocco confirms each date by moon sighting.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "Ramadan 2027 is expected to begin on or around Monday, February 8, 2027, with Eid al-Fitr expected around Wednesday, March 10, according to published astronomical forecasts. Morocco confirms the start and end by local moon sighting, so the official dates can move by a day. Programs can run well during Ramadan if you plan for it: schedule meetings earlier in the day, offer discreet meals for guests who are not fasting, build an iftar into the program, and avoid placing your most demanding days on Eid itself.",
+        ],
+      },
+      {
+        heading: "How Ramadan dates are set in Morocco",
+        paragraphs: [
+          "Ramadan follows the Islamic lunar calendar, which is about 354 days long, so the month moves roughly 10 to 11 days earlier each year. Morocco relies on traditional moon sighting: committees tasked by the Ministry of Islamic Affairs look for the crescent and the date is announced shortly before the month begins. Astronomical calculations give a reliable estimate for planning, but they do not decide the official date.",
+          "For contracts and schedules, treat the forecast as a window rather than a fixed day. Hold one day of flexibility at the start and the end of the month, and avoid contract deadlines or travel days that only work if the official date matches the forecast. Looking further ahead, Ramadan 2028 is expected to begin in late January 2028.",
+        ],
+      },
+      {
+        heading: "What changes for a group program",
+        paragraphs: [
+          "Many Moroccans fast from dawn to sunset, and the evening meal that breaks the fast, iftar, becomes the social center of the day. Business and supplier hours often shift, energy is lower in the afternoon for people who are fasting, and evenings are busy and lively. None of this prevents a program from running, but it does change when things are easiest to do. Ask every supplier, from venues to transport companies to guides, to confirm their Ramadan working hours and staffing in writing for your dates.",
+        ],
+      },
+      {
+        heading: "Scheduling meetings and sessions",
+        paragraphs: [
+          "Put plenaries, workshops and site visits in the morning and early afternoon. Keep late-afternoon sessions short or optional, and give local speakers, staff and attendees who are fasting the option of a lighter role close to sunset. If the agenda must run late, end before sunset or pause for iftar rather than running through it.",
+        ],
+      },
+      {
+        heading: "Food and beverage for a mixed group",
+        paragraphs: [
+          "International attendees who are not fasting still need breakfast, coffee breaks and lunch. Serve them in a private room or a designated area rather than in public view, which is the respectful norm during Ramadan. Confirm every catering and beverage detail with each property in writing for your exact dates, including service hours, menus and any change to bar or restaurant service, rather than assuming normal arrangements apply.",
+        ],
+      },
+      {
+        heading: "Turn iftar into a program highlight",
+        paragraphs: [
+          "A shared iftar is one of the most memorable experiences a group can have in Morocco. Hosted thoughtfully, with local staff and partners invited and the meal timed to sunset, it gives attendees a genuine view of Moroccan hospitality. Plan the evening around the meal: arrival before sunset, the breaking of the fast, then a relaxed dinner and evening program.",
+        ],
+      },
+      {
+        heading: "Eid al-Fitr and the days around it",
+        paragraphs: [
+          "Eid al-Fitr marks the end of Ramadan and is a public holiday in Morocco, when many people travel to be with family. Expect reduced staffing at some suppliers and busier roads and rail around the holiday. Avoid scheduling arrivals, departures or complex production days on Eid unless your partners have confirmed availability. Some groups choose dates just after Eid, when the festive atmosphere continues and normal schedules return.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "When is Ramadan 2027 in Morocco?", answer: "It is expected to begin on or around February 8, 2027, with Eid al-Fitr around March 10. Morocco confirms both dates by local moon sighting." },
+      { question: "Can we hold a corporate event in Morocco during Ramadan?", answer: "Yes. Schedule sessions earlier in the day, serve meals discreetly for guests who are not fasting, and confirm supplier hours for your dates." },
+      { question: "Should we avoid Eid al-Fitr for travel days?", answer: "Usually yes. Eid is a public holiday, staffing can be reduced and transport is busy, so avoid key travel or production days unless partners confirm availability." },
+      { question: "Is an iftar dinner appropriate for an international group?", answer: "Yes, when it is hosted respectfully and timed to sunset. It is often one of the most memorable evenings of a Morocco program." },
+    ],
+    internalLinks: [
+      { label: "A Realistic Planning Timeline for a Morocco Incentive Trip", href: "/insights/morocco-incentive-trip-planning-timeline" },
+      { label: "Accessible and Inclusive Group Travel in Morocco", href: "/insights/accessible-and-inclusive-group-travel-morocco" },
+      { label: "Meetings & Incentives", href: "/services/meetings-incentives" },
+      { label: "Planner Resources", href: "/planner-resources" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "Gulf News, When is Ramadan 2027? Expected date and moon sighting explained", href: "https://gulfnews.com/uae/ramadan/when-is-ramadan-2027-the-expected-date-moon-sighting-and-eid-explained-1.500630523" },
+      { label: "Morocco World News, How Ramadan dates are determined in Morocco", href: "https://www.moroccoworldnews.com/2026/02/278542/when-is-ramadan-2026-in-morocco/" },
+      { label: "Time and Date, Ramadan start dates in Morocco", href: "https://www.timeanddate.com/holidays/morocco/ramadan-begins" },
+    ],
+  },
+  {
+    slug: "marrakech-casablanca-rabat-conference-city",
+    title: "Marrakech, Casablanca or Rabat: Choosing a Morocco Conference City",
+    seoTitle: "Marrakech vs Casablanca vs Rabat for Conferences",
+    category: "Destination guides",
+    excerpt: "How Marrakech, Casablanca and Rabat compare for conferences and meetings, by air access, rail links, venue style and the kind of program each suits.",
+    publishedAt: "2026-12-17",
+    body: [],
+    heroImage: "/insights/marrakech-casablanca-rabat-conference-city.webp",
+    heroAlt: "Comparison graphic of Marrakech, Casablanca and Rabat with airport codes and the programs each city suits",
+    heroCaption: "A summary of the comparison in this guide.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "Choose Marrakech when the program is as much about experience as agenda, such as incentives, executive retreats and conferences with a strong social program. Choose Casablanca when attendees are flying in from many markets and the event is business-first, since it is the country's main international air gateway. Choose Rabat for government, diplomatic and association meetings that benefit from being in the capital. Many programs combine two: a Casablanca or Rabat meeting followed by a Marrakech extension.",
+        ],
+      },
+      {
+        heading: "Start with where attendees are coming from",
+        paragraphs: [
+          "Air access is usually the deciding factor. Casablanca's Mohammed V International Airport (CMN) is Morocco's main international gateway and the hub of Royal Air Maroc, which links it with North America, Europe and Africa. Marrakech Menara (RAK) has many direct flights from Europe, while travelers from North America often connect through Casablanca or a European hub. Rabat–Salé (RBA) is smaller, and many international attendees reach Rabat through Casablanca by road or rail. Map your attendees' origins before you shortlist venues.",
+        ],
+      },
+      {
+        heading: "Marrakech: for incentives, retreats and experience-led meetings",
+        paragraphs: [
+          "Marrakech offers the widest range of venue types in Morocco: international conference hotels, restored palaces and private riads within the medina. It is the natural base for incentive programs and executive retreats, and for conferences that want evening events with a strong sense of place. The Agafay desert and the Atlas foothills are close enough for day programs. The trade-off is that Marrakech is a leisure destination first, so peak-season hotel inventory and dates should be secured early.",
+        ],
+      },
+      {
+        heading: "Casablanca: for business-first conferences",
+        paragraphs: [
+          "As Morocco's largest city and commercial center, Casablanca has business-district hotels and convention facilities suited to corporate conferences and multi-market delegations. Its air connections make it the simplest choice when attendees come from several continents. Casablanca is also on Al Boraq, Morocco's high-speed rail service, which opened in November 2018 and cut the Tangier to Casablanca journey from about 4 hours 45 minutes to about 2 hours 10 minutes, with stops including Kenitra and Rabat.",
+        ],
+      },
+      {
+        heading: "Rabat: for government, diplomatic and association programs",
+        paragraphs: [
+          "Rabat is Morocco's political and administrative capital, home to ministries and embassies. It suits government-adjacent conferences, diplomatic programs and association congresses that need proximity to institutions and a calmer, more formal setting. The Kasbah of the Udayas and the medina give a compact cultural program within the city, and the high-speed line makes Rabat easy to combine with Casablanca or Tangier.",
+        ],
+      },
+      {
+        heading: "Combining cities in one program",
+        paragraphs: [
+          "A two-city program can give attendees both a productive meeting and a memorable experience. Common patterns are a Casablanca conference followed by an optional Marrakech extension, or a Rabat meeting with a post-program stay in Fez or Tangier. Casablanca and Marrakech are also linked by conventional rail and highway. Check current journey times with the national rail operator and your transport provider for your dates, and allow a full half day for each transfer in the schedule.",
+        ],
+      },
+      {
+        heading: "How to make the final choice",
+        paragraphs: [
+          "Score each city on the same criteria: attendee flight options, venue fit for your largest session, hotel inventory for your dates, ground program, protocol needs and budget. Then confirm the venue's capacity for your exact layout in writing before you commit, as covered in our site inspection guide.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "Which Moroccan city is best for an international conference?", answer: "Casablanca is usually the simplest for multi-market attendees because CMN is the main international gateway. Marrakech suits conferences with a strong social program." },
+      { question: "Is Marrakech good for incentive trips?", answer: "Yes. It has the widest range of hotels, palaces and riads, plus easy access to the Agafay desert and Atlas foothills." },
+      { question: "How long is the train from Tangier to Casablanca?", answer: "About 2 hours 10 minutes on the Al Boraq high-speed service, which also stops in Rabat. Check current timetables for your dates." },
+      { question: "Can one program combine Casablanca and Marrakech?", answer: "Yes. A Casablanca meeting with a Marrakech extension is a common pattern. Allow about half a day for the transfer." },
+    ],
+    internalLinks: [
+      { label: "Marrakech", href: "/destinations/marrakech" },
+      { label: "Casablanca", href: "/destinations/casablanca" },
+      { label: "Rabat", href: "/destinations/rabat" },
+      { label: "Conferences & Congresses", href: "/services/conferences-congresses" },
+      { label: "Morocco Site Inspection Guide for Planners", href: "/insights/morocco-site-inspection-guide-for-planners" },
+    ],
+    sources: [
+      { label: "International Railway Journal, Morocco inaugurates Africa's first high-speed line", href: "https://www.railjournal.com/regions/africa/morocco-inaugurates-africas-first-high-speed-line/" },
+      { label: "AirlineGeeks, Royal Air Maroc adds new U.S. route", href: "https://airlinegeeks.com/2025/12/11/royal-air-maroc-adds-new-u-s-route/" },
+    ],
+  },
+  {
+    slug: "group-air-travel-north-america-to-morocco",
+    title: "Getting a Group from North America to Morocco: Gateways, Group Air and Transfers",
+    seoTitle: "Group Air from North America to Morocco",
+    category: "Planning guides",
+    excerpt: "Which North American gateways connect to Casablanca, how group air bookings work, and how to plan arrival windows and transfers for a Morocco program.",
+    publishedAt: "2026-12-17",
+    body: [],
+    heroImage: "/insights/group-air-travel-north-america-to-morocco.webp",
+    heroAlt: "Route diagram from New York, Washington, Miami, Toronto, Montreal and Los Angeles to Casablanca, then onward to Marrakech, Fez, Tangier and Agadir",
+    heroCaption: "Gateways as reported through 2026. Check current schedules before contracting.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "Most North American groups reach Morocco through Casablanca's Mohammed V International Airport (CMN). Royal Air Maroc, Morocco's national airline, has served Casablanca from New York, Washington Dulles, Miami, Toronto and Montreal, and announced a Los Angeles route starting June 7, 2026. From Casablanca, groups connect by air to cities such as Marrakech, Fez, Tangier and Agadir, or continue by rail or road. Other groups connect through a European hub. Book group air early, plan for an overnight eastbound flight, and keep the first day light.",
+        ],
+      },
+      {
+        heading: "Choosing a gateway",
+        paragraphs: [
+          "Start with where your attendees live. A group concentrated near one city can often travel together on a nonstop to Casablanca. A group spread across the U.S. and Canada usually works better with a few gateways that feed one arrival window. Nonstop service on these routes typically runs on set days of the week, not daily: Washington Dulles to Casablanca, for example, was announced at three flights a week on a Boeing 787. Check current schedules and days of operation before you set program dates, because a route's days can decide your arrival day.",
+        ],
+      },
+      {
+        heading: "How group air works",
+        paragraphs: [
+          "Airlines handle groups, often ten or more passengers traveling together, through group desks with their own fares and rules. A group contract usually sets a deposit, deadlines for names and ticketing, and limits on changes. Ask for those terms in writing and line the name deadline up with your registration deadline. For mixed groups, some attendees will book their own flights. Give them a recommended arrival and departure window so transfers can still be grouped.",
+        ],
+      },
+      {
+        heading: "Arrival windows and connections",
+        paragraphs: [
+          "Eastbound flights from North America usually arrive in the morning after an overnight flight. Set one or two arrival windows and run grouped transfers within each. If the program starts in Marrakech or Fez, decide whether the group connects by air through Casablanca, travels by road, or uses rail. The Al Boraq high-speed line links Casablanca, Rabat and Tangier, and conventional rail and highways reach Marrakech. Build in a realistic buffer for international connections, and have a plan for attendees who miss a connection.",
+        ],
+      },
+      {
+        heading: "The first day on the ground",
+        paragraphs: [
+          "Plan day one around rest: check-in, a light lunch, an optional short walk, and a welcome dinner rather than a full agenda. Remind attendees that the dirham is a closed currency, so they will exchange money or use cards and ATMs after arrival. Have a host at the airport with a printed arrivals list, mobile contacts and the transfer plan for late or rebooked guests.",
+        ],
+      },
+      {
+        heading: "What to collect from attendees",
+        paragraphs: [
+          "Collect full names exactly as in passports, passport expiry dates and nationalities, flight details, mobility and dietary needs, and an emergency contact. Set a clear deadline for flight details and send a reminder two weeks before travel. This data feeds both the airline group contract and the ground transfer plan, so collect it once and share it with the people who need it.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "Are there nonstop flights from the U.S. to Morocco?", answer: "Yes. Royal Air Maroc has served Casablanca from New York, Washington Dulles and Miami, and announced Los Angeles from June 2026. Check current schedules." },
+      { question: "Which airport do most North American groups arrive at?", answer: "Casablanca's Mohammed V International Airport (CMN), Royal Air Maroc's hub, with onward connections across Morocco." },
+      { question: "How do we get a group from Casablanca to Marrakech?", answer: "By a connecting flight, by road, or by rail. Allow about half a day and group the transfer around your arrival windows." },
+      { question: "How early should we book group air to Morocco?", answer: "As soon as dates and gateways are set, because nonstop routes operate on set days and group seats on a flight are limited." },
+    ],
+    internalLinks: [
+      { label: "Morocco Entry Requirements for U.S. Group Travelers", href: "/insights/morocco-entry-requirements-us-group-travelers" },
+      { label: "Transportation & Logistics", href: "/services/transportation-logistics" },
+      { label: "North American Representation", href: "/north-america" },
+      { label: "A Realistic Planning Timeline for a Morocco Incentive Trip", href: "/insights/morocco-incentive-trip-planning-timeline" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "AirlineGeeks, Royal Air Maroc adds new U.S. route (Los Angeles)", href: "https://airlinegeeks.com/2025/12/11/royal-air-maroc-adds-new-u-s-route/" },
+      { label: "Metropolitan Washington Airports Authority, Royal Air Maroc nonstop Dulles to Casablanca", href: "https://www.mwaa.com/news/royal-air-maroc-launches-non-stop-service-dulles-international-casablanca" },
+      { label: "International Railway Journal, Morocco's high-speed line", href: "https://www.railjournal.com/regions/africa/morocco-inaugurates-africas-first-high-speed-line/" },
+      { label: "U.S. Department of State, Morocco International Travel Information", href: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Morocco.html" },
+    ],
+  },
+  {
+    slug: "how-to-write-morocco-event-rfp",
+    title: "How to Write an RFP for a Morocco Meeting or Incentive",
+    seoTitle: "How to Write a Morocco Event RFP",
+    category: "Planning guides",
+    excerpt: "The eight things a Morocco event RFP should cover, from group profile and dates to budget and decision timeline, so you get comparable proposals back.",
+    publishedAt: "2026-12-17",
+    body: [],
+    heroImage: "/insights/how-to-write-morocco-event-rfp.webp",
+    heroAlt: "Graphic listing eight sections of a Morocco event RFP, from organization and purpose to deadline and decision process",
+    heroCaption: "The eight RFP sections covered in this guide.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "A good RFP for a Morocco event tells suppliers who you are, why the event exists, who is coming and from where, what dates and space you need, what you can spend, and when you will decide. Add the Morocco-specific details that change a proposal: date flexibility around Ramadan and public holidays, room style (hotel or riad), accessibility and dietary needs, ground transport and the activities you have in mind. The clearer the RFP, the easier it is to compare proposals line by line.",
+        ],
+      },
+      {
+        heading: "1. Organization and purpose",
+        paragraphs: [
+          "Describe your organization, the event and why you are issuing the RFP. Event-industry guidance from Cvent stresses telling the story and stating what you want from the supplier. Say whether the event is one-time or recurring, and what success looks like: a sales incentive, a leadership offsite or an association congress need very different proposals.",
+        ],
+      },
+      {
+        heading: "2. Dates, pattern and flexibility",
+        paragraphs: [
+          "Give preferred dates, the number of nights and how flexible you are. In Morocco, say whether you can work around Ramadan and Eid, which move each year with the lunar calendar. A range of acceptable weeks often produces better availability and pricing than one fixed date.",
+        ],
+      },
+      {
+        heading: "3. Group profile and origins",
+        paragraphs: [
+          "State the expected number of attendees, the range you are planning for, and where they are traveling from. Origins shape the gateway airport, arrival windows and transfers. Include who the attendees are, such as executives, top sales performers, association members or students, because that changes the right hotels and activities.",
+        ],
+      },
+      {
+        heading: "4. Rooms and meeting space",
+        paragraphs: [
+          "Give a room block by night, room types and how many single and double rooms you need. List each meeting session with its layout and number of seats, plus breakout rooms, registration and storage. Say whether you want an international hotel, a palace venue or a riad buyout, since Morocco offers all three and they suit different program sizes.",
+        ],
+      },
+      {
+        heading: "5. Food, beverage and dietary needs",
+        paragraphs: [
+          "List every meal and event you expect the supplier to provide, with the style you have in mind. Flag dietary, religious and allergy needs early so they can be checked with each property and caterer. Ask suppliers to state what is included and what is charged separately.",
+        ],
+      },
+      {
+        heading: "6. Transport and transfers",
+        paragraphs: [
+          "Describe airport arrivals and departures, transfers between cities, and daily movements. Note accessibility requirements for vehicles and routes. If the program covers more than one city, ask each supplier to propose the mode, timing and vehicle type for each leg.",
+        ],
+      },
+      {
+        heading: "7. Budget range and inclusions",
+        paragraphs: [
+          "Share a realistic budget range, per person or in total, and what it must cover. Cvent's guidance recommends sharing budget guidelines and asking for detail on fees and charges. Without a range, suppliers guess, and proposals become hard to compare.",
+        ],
+      },
+      {
+        heading: "8. Deadline and decision process",
+        paragraphs: [
+          "Give the proposal due date, who will review proposals, whether there will be a shortlist, presentations or a site inspection, and when you will decide. Include your contact details and a backup contact. Industry templates such as the Events Industry Council's APEX formats are a useful starting point for structure.",
+        ],
+      },
+      {
+        heading: "Ask for proposals in the same format",
+        paragraphs: [
+          "Ask every supplier to answer in the same order, with prices per item, what is included, what is excluded, validity dates and the cancellation terms. Comparable answers make it far easier to judge value, and they make it obvious which proposals are missing something.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "What should a Morocco event RFP include?", answer: "Your organization and purpose, dates and flexibility, group profile and origins, rooms and space, food and beverage, transport, budget range, and your deadline and decision process." },
+      { question: "Should I share my budget in an RFP?", answer: "Yes, as a range. It lets suppliers propose realistic options and makes proposals easier to compare." },
+      { question: "How do Ramadan and public holidays affect a Morocco RFP?", answer: "They affect supplier hours and availability. State your date flexibility so suppliers can propose the best weeks around them." },
+      { question: "Is there a standard RFP template for events?", answer: "Industry templates such as the Events Industry Council's APEX formats are widely used as a starting structure." },
+    ],
+    internalLinks: [
+      { label: "Request a Proposal", href: "/request-proposal" },
+      { label: "How to Evaluate a Morocco DMC", href: "/insights/how-to-evaluate-a-morocco-dmc" },
+      { label: "Planning a Corporate Event in Morocco During Ramadan", href: "/insights/planning-corporate-events-morocco-ramadan" },
+      { label: "Morocco Site Inspection Guide for Planners", href: "/insights/morocco-site-inspection-guide-for-planners" },
+      { label: "Sample Programs", href: "/programs" },
+    ],
+    sources: [
+      { label: "Cvent, Event planning basics: writing the perfect RFP", href: "https://www.cvent.com/en/blog/events/event-planning-basics-writing-perfect-rfp" },
+      { label: "Meetings & Conventions, CIC releases APEX tool for RFPs", href: "https://www.meetings-conventions.com/News/Third-Party/CIC-Releases-APEX-Tool-for-RFPs" },
+      { label: "Meeting Professionals International, Practical Guide to Meeting Planning", href: "https://www.mpi.org/docs/default-source/membership/mpi_practicalmeetingplanningguide.pdf" },
     ],
   },
 ];

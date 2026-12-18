@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
 import { caseStudies } from "@/content/case-studies";
 
 export const metadata: Metadata = {
-  title: "Case Studies",
-  description: "Recent Morocco Events programs — published only with client approval.",
-  alternates: { canonical: "/case-studies" },
+  ...pageMetadata({
+    title: "Case Studies",
+    description:
+      "Recent Morocco Events programs — published only with client approval.",
+    path: "/case-studies",
+  }),
 };
 
 /**

@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBand from "@/components/CtaBand";
 
 export const metadata: Metadata = {
-  title: "Safety & Risk Management",
-  description: "What to verify about operational risk, emergency support, and planning documentation before contracting a Morocco group program.",
-  alternates: { canonical: "/safety-risk-management" },
+  ...pageMetadata({
+    title: "Safety & Risk Management",
+    description:
+      "What to verify about operational risk, emergency support, and planning documentation before contracting a Morocco group program.",
+    path: "/safety-risk-management",
+  }),
 };
 
 const categories = [

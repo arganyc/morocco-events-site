@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -6,10 +7,12 @@ import CtaBand from "@/components/CtaBand";
 import { destinations } from "@/content/destinations";
 
 export const metadata: Metadata = {
-  title: "Why Morocco — Destination Value for Meetings & Group Travel",
-  description:
-    "Morocco pairs visually striking destinations with a relatively short flight from the U.S. and a hospitality sector experienced with international groups.",
-  alternates: { canonical: "/why-morocco" },
+  ...pageMetadata({
+    title: "Why Morocco for Meetings & Group Travel",
+    description:
+      "Morocco pairs visually striking destinations with a relatively short flight from the U.S. and a hospitality sector experienced with international groups.",
+    path: "/why-morocco",
+  }),
 };
 
 export default function WhyMoroccoPage() {
