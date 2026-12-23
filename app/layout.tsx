@@ -29,6 +29,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "Mcz8Gi6Fg3PTkeo3TRHNxare4XMs3n9fsJQV1WcPRrU",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
