@@ -46,7 +46,7 @@ export default function HomePage() {
         subtitle="Morocco Events is the in-country partner for program design, venues, transportation, production, and on-site delivery — so your group experiences Morocco without you having to manage it from abroad."
         image={{
           src: "/images/morocco-hero.webp",
-          alt: "An event reception set in a Moroccan riad courtyard, with carved plaster, zellige tilework and lanterns",
+          alt: "The courtyard of the Ben Youssef Madrasa in Marrakech, with carved plaster, zellige tilework and a central pool",
         }}
       />
 
