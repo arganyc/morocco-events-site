@@ -673,6 +673,264 @@ export const insightArticles: InsightArticle[] = [
       { label: "Meeting Professionals International, Practical Guide to Meeting Planning", href: "https://www.mpi.org/docs/default-source/membership/mpi_practicalmeetingplanningguide.pdf" },
     ],
   },
+  {
+    slug: "what-a-morocco-dmc-does",
+    title: "What a Morocco DMC Does — and When You Need One",
+    seoTitle: "What a Morocco DMC Does",
+    category: "Planning guides",
+    excerpt:
+      "What a Morocco destination management company actually does, how DMC pricing models work, and the signs your program needs one.",
+    publishedAt: "2026-12-24",
+    body: [],
+    heroImage: "/insights/what-a-morocco-dmc-does.webp",
+    heroAlt: "Illustration of a destination management team coordinating transport, venues and vendors on a map of Morocco",
+    heroCaption: "The core DMC functions covered in this guide: logistics, venues, vendors and production.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "A destination management company (DMC) is the local operating company for a meeting, incentive, conference or event held away from home. In Morocco, a DMC contracts and supervises the ground elements you cannot easily manage from abroad: transport, venues, local vendors, production, staffing and guest activities. You most likely need one when a program spans several suppliers or cities, involves live production, or carries duty-of-care obligations for a group. A single meeting in one hotel, run by that hotel's own events team, may not need one at all.",
+        ],
+      },
+      {
+        heading: "What a DMC is — and what it is not",
+        paragraphs: [
+          "The DMC is a business-to-business service company. It is not a travel agency selling trips to the public, and it is not a tour operator packaging its own fixed itineraries. Its client is usually a company, an association, a meeting planner or an event agency that owns the relationship with the end client.",
+          "That distinction matters in practice. Agencies and planners often work through a DMC on a white-label basis: the DMC operates the program on the ground while the agency keeps the strategy, creative and client relationship. When you brief a DMC, you are buying local contracting power, local knowledge and an accountable team in the destination — not a retail product.",
+        ],
+      },
+      {
+        heading: "Ground logistics and transportation",
+        paragraphs: [
+          "Transport is usually the largest single block of DMC work in Morocco. It covers airport meet-and-greet, arrival and departure transfers, vehicle fleets sized to the group, drivers briefed on the program, and movements between cities and venues across the week.",
+          "Morocco programs often combine gateways and destinations — flying into Casablanca, meeting in Rabat, finishing in Marrakech, for example. A DMC sequences those legs, builds in buffers for traffic and flight changes, and handles the unglamorous details that decide whether a program feels smooth: luggage handling, late arrivals, substituted vehicles and a named contact when something changes at midnight.",
+        ],
+      },
+      {
+        heading: "Venue sourcing and contracting",
+        paragraphs: [
+          "A DMC sources and contracts the spaces a program needs: hotel room blocks, conference and meeting space, and private venues for dinners and receptions. Because it contracts locally and repeatedly, it can usually hold space, negotiate terms and flag constraints — access, curfews, exclusivity, weather backup — that are not visible in a brochure.",
+          "Contracts and payments also run through the DMC, which matters in Morocco: supplier agreements are local, deposits are staged, and the dirham is a closed currency. One local contract and one accountable counterparty is simpler and safer than a foreign planner trying to hold ten separate supplier agreements together.",
+        ],
+      },
+      {
+        heading: "Vendor management and production",
+        paragraphs: [
+          "Catering, audio-visual, staging, lighting, décor, entertainment, translation and interpretation, printing, staffing and security are typically sourced and managed by the DMC. It builds the production schedule, runs load-in and rehearsals, and is the single point of accountability when a vendor is late or a specification changes.",
+          "This is the part of the service that is hardest to replace from abroad. A planner in another time zone cannot easily verify a stage build or re-crew a transfer at short notice; a local operating team can. Ask any DMC you brief to describe who is physically on site during your program and what their escalation path looks like — the answer tells you a great deal about operational depth.",
+        ],
+      },
+      {
+        heading: "Program design and guest experience",
+        paragraphs: [
+          "Beyond logistics, a DMC designs the destination content of the program: excursions and activities, spouse and guest programs, team activities, cultural experiences, dine-arounds and gala concepts. The value is curation backed by operations — knowing which experience works for 40 guests and which only works for 12, what the real transfer time is, and what the weather does to the plan in a given month.",
+          "Good program design also protects the meeting itself. Activities are sequenced around session times and energy levels, alternatives are planned for guests who opt out, and every guest-facing element is checked against the group's accessibility, dietary and religious requirements rather than assumed.",
+        ],
+      },
+      {
+        heading: "How DMC pricing generally works",
+        paragraphs: [
+          "DMC pricing usually follows one of three models, and many proposals blend them. Under a management-fee model, you pay a stated fee for the DMC's services and supplier costs are passed through at cost or at documented net rates. Under a markup model, the DMC quotes one all-in price and earns its margin within the rates it negotiates with suppliers. A hybrid model charges a fee for program management and applies margins to some supplier categories.",
+          "None of these models is automatically better. What matters is transparency: ask for line-item pricing, what is included and excluded, which currency the quote is in, the payment and deposit schedule, and the cancellation terms. Ask, too, how supplier changes after contracting are priced. A DMC that answers these questions clearly at proposal stage is showing you how it will behave during the program.",
+        ],
+      },
+      {
+        heading: "When you need a DMC — and when you may not",
+        paragraphs: [
+          "You most likely need a DMC if your program involves more than one city or venue, live production or entertainment, a group large enough that transfers need coordinating, contracted activities outside the hotel, or attendees for whom your organization carries a duty of care. Language, contracting practice and supplier payment norms in Morocco all add friction for a planner operating from abroad.",
+          "You may not need one for a small, single-hotel meeting where the property's own conference team can contract everything under one roof, or for a simple room block with an airport transfer. In those cases a DMC can still quote for the ground elements, but be honest with yourself about whether the added layer earns its cost. A good DMC will tell you when a program does not need it.",
+        ],
+      },
+      {
+        heading: "How to evaluate a DMC once you have decided to use one",
+        paragraphs: [
+          "Deciding to use a DMC and choosing which one are separate decisions. Evaluation comes down to operational depth, documentation and behavior: direct contracting versus subcontracting, insurance and registration documents, references from comparable programs, response time during the proposal process, and a specific answer on emergency handling. Our companion guide walks through the vetting questions in detail.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "What does DMC stand for?", answer: "Destination management company — a local business-to-business company that designs and operates the ground elements of meetings, incentives, conferences and events in its destination." },
+      { question: "Is a DMC the same as a travel agency?", answer: "No. A travel agency sells travel to the public. A DMC contracts and operates program elements — transport, venues, vendors, production — for companies, planners and agencies." },
+      { question: "How do DMCs charge for their services?", answer: "Usually through a management fee, a margin within supplier rates, or a blend of both. Ask for line-item pricing, the quote currency, payment schedule and cancellation terms before you contract." },
+      { question: "Can our agency use a DMC without giving up the client relationship?", answer: "Yes. DMCs commonly work white-label behind agencies and planners, operating the program locally while the agency keeps strategy, creative and the client relationship." },
+    ],
+    internalLinks: [
+      { label: "How to Evaluate a Morocco DMC", href: "/insights/how-to-evaluate-a-morocco-dmc" },
+      { label: "Meetings & Incentives", href: "/services/meetings-incentives" },
+      { label: "Transportation & Logistics", href: "/services/transportation-logistics" },
+      { label: "Planner Resources", href: "/planner-resources" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "Association of Destination Management Executives International (ADMEI)", href: "https://www.admei.org" },
+      { label: "Meeting Professionals International, Practical Guide to Meeting Planning", href: "https://www.mpi.org/docs/default-source/membership/mpi_practicalmeetingplanningguide.pdf" },
+    ],
+  },
+  {
+    slug: "destination-wedding-morocco-planning-guide",
+    title: "Destination Wedding in Morocco: A Planning Guide",
+    seoTitle: "Destination Wedding in Morocco: Guide",
+    category: "Planning guides",
+    excerpt:
+      "Venue types, seasons, a realistic timeline and the legal paperwork question for a destination wedding in Morocco or Marrakech.",
+    publishedAt: "2026-12-24",
+    body: [],
+    heroImage: "/insights/destination-wedding-morocco-planning-guide.webp",
+    heroAlt: "Illustration of a wedding celebration in a generic Moroccan courtyard venue with lanterns and long banquet tables",
+    heroCaption: "Venue types, seasons and planning stages covered in this guide.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "A destination wedding in Morocco usually means a multi-day celebration built around one distinctive setting — a Marrakech palace or riad, a desert camp in the Agafay, a coastal venue near Essaouira, or a mountain lodge in the Atlas foothills. Plan on 12 months or more for popular dates, choose spring or autumn for the most comfortable weather, and decide early how you will handle the legal ceremony: many international couples complete the legal marriage at home and hold the celebration in Morocco, because marrying legally in Morocco involves local procedures that vary by nationality. Confirm your own position with your consulate before you commit to a plan.",
+        ],
+      },
+      {
+        heading: "Why couples choose Morocco",
+        paragraphs: [
+          "Morocco offers an unusual range of settings within short distances of each other. A wedding weekend can pair a welcome evening in a medina riad, a ceremony in a palm-grove garden and a night under desert skies, all from one base. Marrakech is the most common choice because of its venue stock and flight connections, which is why searches for a wedding in Marrakech dominate this niche.",
+          "The other draw is hospitality as an experience: Moroccan celebrations are traditionally generous, musical and food-led, and local vendors are used to events that run across several days rather than a single evening. For guests traveling from North America or Europe, the wedding doubles as a trip most would not otherwise take.",
+        ],
+      },
+      {
+        heading: "Venue types to consider",
+        paragraphs: [
+          "Historic palaces and large riads suit couples who want architecture to do the decorating — courtyards, tilework and gardens — and who are comfortable with the access and layout quirks of older buildings. Resort hotels and private villas outside the medina offer easier logistics, more bedrooms on site and purpose-built event lawns.",
+          "Desert camps in the Agafay, about an hour from Marrakech, host ceremonies at sunset and dinners under the stars, with guests transferred in and out or staying in luxury tents. Coastal venues around Essaouira and Agadir trade the desert palette for Atlantic light and sea air, and Atlas foothill properties suit smaller, cooler mountain celebrations. Treat any capacity or capability figure as provisional until the venue confirms it in writing for your layout and date.",
+        ],
+      },
+      {
+        heading: "The legal side, in general terms",
+        paragraphs: [
+          "Be clear-eyed about the paperwork. A legally binding marriage in Morocco for foreign nationals involves Moroccan legal procedures, documents from your home country, certified translations and appointments with local authorities and officials. The exact requirements differ by nationality, by the couple's circumstances and sometimes by the city where the marriage is registered — and they change.",
+          "For that reason, many international couples sign the legal marriage in their home country, before or after the trip, and treat the Moroccan event as the wedding celebration itself, with a symbolic or religious ceremony designed around them. Others do complete the Moroccan legal process, allowing extra weeks and local legal help. Neither route is wrong, but the decision shapes your timeline and document list, so take it early — and verify the current requirements for your nationality with your consulate and a Moroccan legal professional rather than relying on any guide, including this one.",
+        ],
+      },
+      {
+        heading: "Seasons and weather",
+        paragraphs: [
+          "Spring (roughly March to May) and autumn (roughly September to November) are the most comfortable windows for most of Morocco: warm days, mild evenings and the best conditions for outdoor ceremonies. These are also the most requested periods, so venues and key vendors are booked earliest for these months.",
+          "Summer brings serious heat inland — Marrakech regularly exceeds temperatures at which a midday outdoor ceremony is comfortable — though the coast stays cooler. Winter days are often mild and bright, but desert and mountain evenings are cold, and heating and cover need planning. Check where Ramadan falls in your year, too: it affects supplier hours and the rhythm of the country, and your planner should confirm arrangements for your exact dates.",
+        ],
+      },
+      {
+        heading: "A realistic planning timeline",
+        paragraphs: [
+          "Twelve to eighteen months out is not too early to hold a venue for a peak-season date and to book a planner or destination management partner. This is also when the legal-ceremony decision belongs, because document gathering runs on government timescales, not wedding ones.",
+          "Nine to twelve months out, contract the core vendors — catering, photography, music, décor and production — and block guest rooms. Six to nine months out, send invitations with clear travel guidance: most guests will fly into Marrakech directly from Europe or connect through Casablanca. In the final three months, confirm guest numbers, finalize transfers and rooming lists, and lock the running order for each day of the celebration.",
+        ],
+      },
+      {
+        heading: "Guest logistics and the multi-day shape",
+        paragraphs: [
+          "Destination weddings in Morocco typically run two to four days: an arrival and welcome evening, the wedding day itself, and a relaxed final event such as a pool day, a souk visit or a desert excursion. Build the schedule around rest as much as celebration — guests arriving from North America have crossed several time zones.",
+          "Group your transfers around arrival windows, give guests one clear information source for times and meeting points, and collect dietary and accessibility needs with your RSVPs. The same discipline that runs a good corporate program is what makes a wedding weekend feel effortless to the people attending it.",
+        ],
+      },
+      {
+        heading: "Working with local vendors",
+        paragraphs: [
+          "Whether you work through a wedding planner, a DMC or a venue team, insist on written confirmations for the things that matter: the exact spaces you have, setup and curfew times, what production is included, weather backup, and who is in charge on the day. Verify claims that affect the contract with documents, and hold a contingency plan for heat, wind or rain appropriate to your venue type and season.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "Can foreigners legally marry in Morocco?", answer: "It is possible, but it involves Moroccan legal procedures and documents that vary by nationality and circumstance. Many couples complete the legal marriage at home and celebrate in Morocco. Confirm current requirements with your consulate." },
+      { question: "What is the best time of year for a wedding in Marrakech?", answer: "Spring and autumn offer the most comfortable weather for outdoor celebrations. Summer is very hot inland, and winter evenings in the desert and mountains are cold." },
+      { question: "How far in advance should we book?", answer: "For peak-season dates, hold the venue 12 to 18 months ahead, contract core vendors at 9 to 12 months, and invite guests early enough for international travel planning." },
+      { question: "How many days does a Morocco destination wedding usually run?", answer: "Typically two to four days: a welcome event, the wedding day, and a relaxed closing activity, with transfers and rest time built around them." },
+    ],
+    internalLinks: [
+      { label: "Destination Weddings & Celebrations", href: "/services/destination-weddings-celebrations" },
+      { label: "Marrakech", href: "/destinations/marrakech" },
+      { label: "Agafay Desert", href: "/destinations/agafay-desert" },
+      { label: "Essaouira", href: "/destinations/essaouira" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "U.S. Department of State, Morocco International Travel Information", href: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Morocco.html" },
+    ],
+  },
+  {
+    slug: "meetings-and-conferences-in-casablanca",
+    title: "Meetings and Conferences in Casablanca: A Planner's Guide",
+    seoTitle: "Meetings & Conferences in Casablanca",
+    category: "Destination guides",
+    excerpt:
+      "Why Casablanca works for corporate meetings: venue types, districts, airport and rail logistics, and how to plan a conference there.",
+    publishedAt: "2026-12-24",
+    body: [],
+    heroImage: "/insights/meetings-and-conferences-in-casablanca.webp",
+    heroAlt: "Illustration of a business conference in a generic modern Casablanca hotel meeting room with city views",
+    heroCaption: "Districts, venue types and logistics covered in this guide.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "Casablanca is Morocco's business-first meeting city: it is the country's largest city and commercial center, home to its main international airport, and stocked with the business hotels and conference facilities that corporate programs need. Choose it when attendees fly in from several markets, when the agenda matters more than the setting, and when you want the option of adding Rabat or Marrakech as an extension. Plan around traffic — build generous transfer times into the schedule — and confirm every venue's capacity and services in writing for your dates and layout.",
+        ],
+      },
+      {
+        heading: "Why Casablanca works for business events",
+        paragraphs: [
+          "Casablanca is where Morocco does business. Corporate headquarters, banks, professional services and the country's main port are concentrated here, and that shows in the event infrastructure: international business hotels with dedicated meeting floors, professional AV and interpretation suppliers, and staff used to corporate protocols and timings.",
+          "It is also the easiest Moroccan city to reach. Mohammed V International Airport (CMN), roughly 30 kilometres south of the centre, is the country's principal international gateway and the hub of Royal Air Maroc, with connections across Europe, Africa and North America. For a delegation arriving from five countries on five different routings, that connectivity is usually the deciding factor.",
+        ],
+      },
+      {
+        heading: "Districts, in general terms",
+        paragraphs: [
+          "The historic centre and the Habous quarter give a program character — government buildings, the old medina and traditional architecture within a compact area — and suit receptions and cultural add-ons more than large conferences. Maârif and the central business streets hold many of the mid-range business hotels and offices, practical for working meetings.",
+          "Anfa, the established residential district to the west, hosts larger hotels and quieter meeting settings, while the Ain Diab corniche along the Atlantic is lined with hotels and restaurants suited to executive dinners and social programs. The Casablanca Finance City district in the south has drawn financial institutions and the offices that serve them, and business facilities have grown with it. Match the district to the program: agenda-heavy conferences usually prioritize hotel meeting capacity over neighborhood charm.",
+        ],
+      },
+      {
+        heading: "Venue types",
+        paragraphs: [
+          "Most corporate meetings in Casablanca run in business hotels, which combine meeting rooms, bedrooms, catering and AV under one contract — the simplest format for one- to three-day programs. Larger conferences and congresses use dedicated conference facilities or the biggest hotel ballrooms and meeting floors, sometimes with exhibition space attached.",
+          "For receptions and gala elements, planners use private venues, corniche restaurants and hotel terraces. Whatever the format, apply the same rule as anywhere in Morocco: a capacity quoted on a tour is a starting point, not a commitment. Get the capacity for your exact layout, the load-in and production arrangements, interpretation booth space if you need it, and any noise or curfew limits confirmed in writing before you contract.",
+        ],
+      },
+      {
+        heading: "Arriving and moving around",
+        paragraphs: [
+          "Most international attendees arrive at CMN. The airport is connected to the city by road and by a rail link to Casablanca's stations, and a DMC or hotel transfer desk can meet arrivals in groups. Allow generous time for the airport run: traffic on the approach roads and inside the city is heavy at peak hours, and a tight transfer is the most common avoidable stress in a Casablanca program.",
+          "Within the city, attendees move by taxi, private vehicle or the modern tramway that crosses the main districts. Casablanca is also a rail hub: the Al Boraq high-speed service links the city with Kenitra, Rabat and Tangier — cutting the Tangier journey to about 2 hours 10 minutes — and conventional trains and the highway connect it with Marrakech. That makes day sessions, speaker arrivals and two-city programs practical.",
+        ],
+      },
+      {
+        heading: "Combining Casablanca with Rabat or Marrakech",
+        paragraphs: [
+          "A common pattern is to meet in Casablanca and extend elsewhere: Rabat, the capital, is an easy rail hop for a government-adjacent session or a cultural day, and Marrakech offers the incentive-style extension — palaces, gardens and the Agafay desert — after the business is done. Our comparison guide to the three conference cities works through which city suits which program in more detail.",
+          "When you combine cities, schedule the transfer as part of the program rather than dead time: a half day for the move, luggage handled separately where possible, and no critical session scheduled against a best-case arrival.",
+        ],
+      },
+      {
+        heading: "Practical details that affect the plan",
+        paragraphs: [
+          "Business in Casablanca runs Monday to Friday, with Friday midday prayer a normal scheduling consideration for sessions involving local speakers and staff. French is widely used in business alongside Arabic, and English is common in international hotels and larger suppliers; for plenary content, confirm whether your audience needs simultaneous interpretation and book it as a production line, not an afterthought.",
+          "As elsewhere in Morocco, the dirham is a closed currency, so attendees exchange money after arrival. And if your dates may fall in Ramadan, check the expected dates for your year and confirm supplier hours in writing — sessions earlier in the day and a program built around iftar work well, as our Ramadan planning guide explains.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "Which airport serves Casablanca meetings?", answer: "Mohammed V International Airport (CMN), about 30 kilometres south of the centre. It is Morocco's main international gateway and Royal Air Maroc's hub." },
+      { question: "Is Casablanca or Marrakech better for a conference?", answer: "Casablanca suits business-first conferences with attendees flying in from many markets. Marrakech suits conferences with a strong social or incentive program. Many programs combine both." },
+      { question: "How do attendees get from Casablanca to Rabat?", answer: "By the Al Boraq high-speed rail service, which also continues to Tangier, or by road. Check current timetables with the national rail operator for your dates." },
+      { question: "What languages are used at business events in Casablanca?", answer: "French and Arabic are the working languages of business; English is common in international hotels and suppliers. Confirm interpretation needs for plenary sessions in advance." },
+    ],
+    internalLinks: [
+      { label: "Casablanca", href: "/destinations/casablanca" },
+      { label: "Conferences & Congresses", href: "/services/conferences-congresses" },
+      { label: "Meetings & Incentives", href: "/services/meetings-incentives" },
+      { label: "Marrakech, Casablanca or Rabat: Choosing a Morocco Conference City", href: "/insights/marrakech-casablanca-rabat-conference-city" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "International Railway Journal, Morocco inaugurates Africa's first high-speed line", href: "https://www.railjournal.com/regions/africa/morocco-inaugurates-africas-first-high-speed-line/" },
+      { label: "U.S. Department of State, Morocco International Travel Information", href: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Morocco.html" },
+    ],
+  },
 ];
 
 export function getInsightBySlug(slug: string) {
