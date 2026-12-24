@@ -683,7 +683,7 @@ export const insightArticles: InsightArticle[] = [
     publishedAt: "2026-12-24",
     body: [],
     heroImage: "/insights/what-a-morocco-dmc-does.webp",
-    heroAlt: "Illustration of a destination management team coordinating transport, venues and vendors on a map of Morocco",
+    heroAlt: "A luxury tent camp in the Moroccan Sahara at twilight, with white tents set among the dunes",
     heroCaption: "The core DMC functions covered in this guide: logistics, venues, vendors and production.",
     sections: [
       {
@@ -776,7 +776,7 @@ export const insightArticles: InsightArticle[] = [
     publishedAt: "2026-12-24",
     body: [],
     heroImage: "/insights/destination-wedding-morocco-planning-guide.webp",
-    heroAlt: "Illustration of a wedding celebration in a generic Moroccan courtyard venue with lanterns and long banquet tables",
+    heroAlt: "An outdoor wedding reception with long banquet tables set under warm evening lights",
     heroCaption: "Venue types, seasons and planning stages covered in this guide.",
     sections: [
       {
@@ -861,7 +861,7 @@ export const insightArticles: InsightArticle[] = [
     publishedAt: "2026-12-24",
     body: [],
     heroImage: "/insights/meetings-and-conferences-in-casablanca.webp",
-    heroAlt: "Illustration of a business conference in a generic modern Casablanca hotel meeting room with city views",
+    heroAlt: "The Hassan II Mosque in Casablanca, Morocco, under a blue sky",
     heroCaption: "Districts, venue types and logistics covered in this guide.",
     sections: [
       {
