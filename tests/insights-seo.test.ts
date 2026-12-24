@@ -9,7 +9,7 @@ import { fitTitle, MAX_TITLE_LENGTH, MAX_DESCRIPTION_LENGTH } from "@/lib/seo";
 
 const staticRoutes = [
   "/", "/about", "/why-morocco", "/services", "/destinations", "/programs", "/case-studies",
-  "/planner-resources", "/insights", "/safety-risk-management", "/sustainability",
+  "/planner-resources", "/insights", "/blog", "/safety-risk-management", "/sustainability",
   "/north-america", "/request-proposal", "/contact",
 ];
 

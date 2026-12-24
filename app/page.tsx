@@ -44,6 +44,10 @@ export default function HomePage() {
         eyebrow="Meetings · Incentives · Weddings · Tailor-Made Travel"
         title={business.tagline}
         subtitle="Morocco Events is the in-country partner for program design, venues, transportation, production, and on-site delivery — so your group experiences Morocco without you having to manage it from abroad."
+        image={{
+          src: "/images/morocco-hero.webp",
+          alt: "An event reception set in a Moroccan riad courtyard, with carved plaster, zellige tilework and lanterns",
+        }}
       />
 
       <section className="mx-auto max-w-content px-5 py-14 lg:px-8">

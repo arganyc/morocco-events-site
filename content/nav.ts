@@ -23,6 +23,7 @@ export const primaryNav = [
   { label: "Case Studies", href: "/case-studies" },
   { label: "Planner Resources", href: "/planner-resources" },
   { label: "Insights", href: "/insights" },
+  { label: "Blog", href: "/blog" },
 ];
 
 export const footerNav = [
