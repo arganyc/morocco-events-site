@@ -5,6 +5,8 @@ const nextConfig = {
     remotePatterns: [
       // Add the CMS/DAM/CDN hostname(s) that will serve production imagery here.
       // Example: { protocol: 'https', hostname: 'images.moroccoevents.pro' }
+      // Free-licensed article photos from Pexels (credited on each article).
+      { protocol: 'https', hostname: 'images.pexels.com', pathname: '/photos/**' },
     ],
   },
   async headers() {
