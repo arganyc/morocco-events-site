@@ -931,6 +931,351 @@ export const insightArticles: InsightArticle[] = [
       { label: "U.S. Department of State, Morocco International Travel Information", href: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Morocco.html" },
     ],
   },
+  {
+    slug: "best-time-for-group-events-morocco",
+    title: "The Best Time of Year for a Group Event or Incentive in Morocco",
+    seoTitle: "Best Time for a Group Event in Morocco",
+    category: "Planning guides",
+    excerpt: "Month-by-month guidance on Morocco's seasons for meetings, incentives and retreats: heat, cool nights, rain, Ramadan and what each means for your program.",
+    publishedAt: "2026-12-25",
+    body: [],
+    heroImage: "/insights/best-time-for-group-events-morocco.webp",
+    heroAlt: "Chart of Marrakech seasons by month: cool season from mid-November to early March, hot season from late June to early September, and the spring and autumn windows in between",
+    heroCaption: "Illustration based on Marrakech climate averages. Coastal and mountain areas differ.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "For most groups, the strongest windows in Marrakech and inland Morocco are spring (mid-March to late June) and autumn (mid-September to mid-November). Daytime weather suits outdoor activities, evenings are comfortable for terrace and garden dinners, and rain is light. Summer is hot inland, with average daily highs in Marrakech above 34°C (93°F) from late June to early September. Winter is mild by day but cold at night, especially in the desert and mountains. Check the Ramadan dates for your year before you fix dates in any season.",
+        ],
+      },
+      {
+        heading: "Spring: the busiest window for incentives",
+        paragraphs: [
+          "Spring combines warm days with cool evenings, which is why it is popular with incentive programs and executive retreats. Climate averages for Marrakech put the peak for general outdoor comfort around the third week of May. March can still bring a few wet days, so keep a covered option for any outdoor dinner early in the season.",
+          "Because spring is in demand, hotels, riads and desert camps fill early for group dates. Treat spring programs as a long-lead booking and hold space as soon as your dates and room block are clear.",
+        ],
+      },
+      {
+        heading: "Summer: plan around the heat",
+        paragraphs: [
+          "July and August are the hottest months in Marrakech, with average highs near 37°C (98°F) and lows around 21°C (70°F). Summer programs still work, but the shape of each day changes: activities move to early morning and evening, midday becomes pool, spa or indoor sessions, and long road transfers are best scheduled early.",
+          "Coastal cities such as Essaouira, Agadir and Tangier are usually milder than Marrakech in summer, so a coastal base or a split program can help. Ask each desert camp and outdoor venue whether it operates in the hot months, because some reduce operations or close.",
+        ],
+      },
+      {
+        heading: "Autumn: a second strong window",
+        paragraphs: [
+          "From mid-September to mid-November, temperatures ease and outdoor events return to the full day. Autumn often works well for conferences and association meetings that avoid the spring rush. November is the wettest month in Marrakech on average, at about 36 mm of rain, which is still modest, but it is worth a weather plan for open-air gala dinners late in the season.",
+        ],
+      },
+      {
+        heading: "Winter: mild days, cold nights",
+        paragraphs: [
+          "From mid-November to early March, average daily highs in Marrakech stay below 22°C (72°F). January averages a high near 19°C (66°F) and a low near 7°C (44°F). Days are pleasant for city programs, but evenings outdoors need heaters, blankets and a warm layer, and desert camps and the Atlas Mountains are colder still. Winter can be good value for meetings that run mostly indoors.",
+        ],
+      },
+      {
+        heading: "Ramadan, holidays and other date checks",
+        paragraphs: [
+          "Ramadan moves earlier each year on the Western calendar. It is expected to begin around February 8 in 2027 and in late January in 2028, with exact dates confirmed by local moon sighting. Programs still run during Ramadan, but daytime dining, meeting hours and evening schedules change. Read our Ramadan planning guide before fixing dates in those weeks.",
+          "Also check public holidays, school holiday periods in your attendees' home countries, and major events in your chosen city, any of which can affect flights and hotel availability.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "What is the best month for a corporate event in Marrakech?", answer: "April, May, October and early November are usually the most comfortable. Climate averages put the peak for outdoor comfort around mid to late May." },
+      { question: "Is summer too hot for a group trip to Morocco?", answer: "Inland it is hot, with Marrakech averaging highs near 37°C (98°F) in July and August. Groups can still travel by shifting activities to mornings and evenings or using a coastal base." },
+      { question: "Does it get cold in Morocco in winter?", answer: "Days are mild, but nights are cold. Marrakech averages a January low near 7°C (44°F), and the desert and mountains are colder." },
+      { question: "Can we hold an event in Morocco during Ramadan?", answer: "Yes. Meeting hours, daytime dining and evening schedules change, so plan the program around the fast and confirm venue policies early." },
+    ],
+    internalLinks: [
+      { label: "Planning a Corporate Event in Morocco During Ramadan", href: "/insights/planning-corporate-events-morocco-ramadan" },
+      { label: "A Realistic Planning Timeline for a Morocco Incentive Trip", href: "/insights/morocco-incentive-trip-planning-timeline" },
+      { label: "Marrakech", href: "/destinations/marrakech" },
+      { label: "Agafay Desert", href: "/destinations/agafay-desert" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "WeatherSpark, Climate and average weather year round in Marrakesh", href: "https://weatherspark.com/y/32742/Average-Weather-in-Marrakesh-Morocco-Year-Round" },
+      { label: "Time and Date, Ramadan dates", href: "https://www.timeanddate.com/holidays/morocco/ramadan-begins" },
+    ],
+  },
+  {
+    slug: "morocco-incentive-trip-budget",
+    title: "How to Budget a Morocco Incentive Trip: What Drives the Cost Per Person",
+    seoTitle: "Morocco Incentive Trip Budget: Cost Drivers",
+    category: "Planning guides",
+    excerpt: "The line items that shape a Morocco incentive budget, from air and hotels to taxes, activities and contingency, plus ways to protect the guest experience.",
+    publishedAt: "2026-12-25",
+    body: [],
+    heroImage: "/insights/morocco-incentive-trip-budget.webp",
+    heroAlt: "Diagram of the main cost lines in a Morocco incentive budget: air, accommodation, food and beverage, ground transport, activities, production, staffing, taxes and contingency",
+    heroCaption: "Illustration of typical budget lines. Actual shares vary by program.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "A Morocco incentive budget is driven mostly by four things: how far attendees fly, the hotel tier and season, how many fully hosted meals and events you include, and how much you move the group around. Across the industry, the Incentive Research Foundation reports average per-person incentive spend of about $5,100 in its 2025 Incentive Travel Index. Treat that as context, not a quote: your own figure depends on dates, headcount and program design, so build the budget line by line and get a costed proposal against a clear brief.",
+        ],
+      },
+      {
+        heading: "Air: usually the largest single line",
+        paragraphs: [
+          "For North American groups, air often outweighs any one ground cost. Nonstop routes to Casablanca operate on set days of the week, and group seats on a given flight are limited, so fares depend heavily on how early you book and how flexible your dates are. Decide early whether you will buy group air, let attendees book within an arrival window, or mix the two. Our group air guide covers the options.",
+        ],
+      },
+      {
+        heading: "Accommodation and taxes",
+        paragraphs: [
+          "Room rates move with hotel category, season and how many rooms you need on peak nights. A riad buyout, a resort block and a villa estate are priced very differently, and minimum stays or full buyouts can apply at small properties. Ask whether quoted rates include breakfast, service and taxes.",
+          "Morocco charges tourist taxes per person, per night, which vary by accommodation category and city and are often not included in the room rate. Ask every hotel to state its current amounts in writing so they land in your budget, not on attendees' bills at checkout.",
+        ],
+      },
+      {
+        heading: "Food, beverage and hosted events",
+        paragraphs: [
+          "Each fully hosted dinner, especially an off-site gala in a palace, garden or desert setting, adds venue hire, catering, staffing, lighting, transport and often entertainment. Alcohol availability and pricing vary by venue, so confirm beverage packages early. Many programs balance one or two signature dinners with hosted meals at the hotel and an evening of free time.",
+        ],
+      },
+      {
+        heading: "Ground transport, activities and production",
+        paragraphs: [
+          "Coaches, minibuses and 4x4 vehicles are priced by vehicle and distance, so the number of transfers and the size of vehicles matter more than headcount alone. Activities such as cooking classes, desert experiences and guided visits are usually priced per person with minimums. Audiovisual, staging and branding for meetings or awards evenings can be a significant line, so share your production needs in the brief rather than adding them later.",
+        ],
+      },
+      {
+        heading: "Currency, contingency and ways to save",
+        paragraphs: [
+          "The Moroccan dirham is a closed currency, and many local suppliers price in dirhams, so ask how your contract handles currency and when payments fall due. Hold a contingency line for exchange movements, late additions and on-site changes.",
+          "When budgets are tight, the IRF reports that buyers most often trim gifting, choose less expensive destinations or shorten trips. In Morocco, practical levers include traveling in a shoulder season, keeping the group in one or two bases instead of touring, replacing a second gala with a hosted dinner at the hotel, and choosing a destination close to Marrakech, such as the Agafay Desert, rather than a long Sahara transfer.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "How much does an incentive trip to Morocco cost per person?", answer: "It depends on air, hotel tier, season and program design. For industry context, the IRF reports average incentive spend of about $5,100 per person in 2025. Ask for a costed proposal against your brief." },
+      { question: "Are Moroccan tourist taxes included in hotel rates?", answer: "Often not. Tourist taxes are charged per person, per night and vary by hotel category and city, so ask each hotel to confirm its amounts in writing." },
+      { question: "What is the biggest cost in a Morocco incentive budget?", answer: "For North American groups, air is often the largest single line, followed by accommodation and hosted events." },
+      { question: "How can we reduce the cost of a Morocco incentive trip?", answer: "Travel in a shoulder season, limit hotel moves, swap one off-site gala for a hosted hotel dinner, and choose experiences near your base." },
+    ],
+    internalLinks: [
+      { label: "Getting a Group from North America to Morocco", href: "/insights/group-air-travel-north-america-to-morocco" },
+      { label: "How to Write an RFP for a Morocco Meeting or Incentive", href: "/insights/how-to-write-morocco-event-rfp" },
+      { label: "Meetings & Incentives", href: "/services/meetings-incentives" },
+      { label: "Sample Morocco Incentive Program", href: "/programs/morocco-incentive-program" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "Incentive Research Foundation, IRF 2026 Trends Report", href: "https://theirf.org/research_post/irf-2026-trends-report/" },
+      { label: "Wise, Morocco tourist tax: what you need to know", href: "https://wise.com/gb/blog/morocco-tourist-tax" },
+      { label: "U.S. Department of State, Morocco International Travel Information", href: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Morocco.html" },
+    ],
+  },
+  {
+    slug: "corporate-retreat-marrakech-venue-types",
+    title: "Planning a Corporate Retreat in Marrakech: Riad, Villa or Resort?",
+    seoTitle: "Corporate Retreat in Marrakech: Venue Types",
+    category: "Planning guides",
+    excerpt: "How to choose between a medina riad buyout, a Palmeraie villa estate and a full-service resort for a Marrakech corporate retreat or leadership offsite.",
+    publishedAt: "2026-12-25",
+    body: [],
+    heroImage: "/insights/corporate-retreat-marrakech-venue-types.webp",
+    heroAlt: "Comparison graphic of three Marrakech retreat venue types: medina riad, villa estate and full-service resort, with typical group size and strengths for each",
+    heroCaption: "Illustration only, not a specific venue.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "Marrakech suits corporate retreats because it combines a busy international airport, a wide range of private venues and easy access to desert and mountain settings. Choose a medina riad buyout for a small, immersive group; a villa estate for a self-contained offsite where the team meets, eats and stays on one property; and a full-service resort for larger groups that need meeting rooms, room inventory and on-site services. Group size, meeting needs and how much the team will move around decide the choice.",
+        ],
+      },
+      {
+        heading: "Why Marrakech works for retreats",
+        paragraphs: [
+          "Marrakech-Menara Airport handled about 10.2 million passengers in 2025, up about 10% on 2024, according to Morocco's airports authority, ONDA. Strong air links make it easier to assemble a group from several countries. The historic medina, a UNESCO World Heritage Site since 1985, gives retreats a setting for evening walks, private dinners and cultural sessions, while the Agafay Desert and the Atlas foothills offer a change of scene within a short drive.",
+        ],
+      },
+      {
+        heading: "Option 1: a medina riad buyout",
+        paragraphs: [
+          "A riad is a traditional house built around an inner courtyard. Taking over a whole riad gives a small leadership group privacy and atmosphere. Most riads have limited room counts, so larger groups may need two neighboring properties. Many medina lanes are too narrow for coaches, so plan for luggage porters, short walks from the nearest drop-off point and clear guidance for attendees with limited mobility.",
+          "Check meeting space carefully: courtyards and salons are beautiful but may need extra audiovisual equipment, and sound carries in open courtyards.",
+        ],
+      },
+      {
+        heading: "Option 2: a villa or estate",
+        paragraphs: [
+          "Villa estates, often in the Palmeraie or on the city's outskirts, let a team stay, meet and dine on one site with gardens and pools. They suit offsites that mix strategy sessions with downtime. Confirm the number of bedrooms and how rooms are shared, whether the property can supply a dedicated meeting room with reliable Wi-Fi, and how meals, staffing and transport to the city will be handled.",
+        ],
+      },
+      {
+        heading: "Option 3: a full-service resort",
+        paragraphs: [
+          "Resorts and large hotels offer meeting rooms, breakout spaces, room inventory, spa and restaurants under one roof. They suit groups that need dependable audiovisual support, plenary space or more rooms than a riad or villa can provide. Some resorts accept partial or full buyouts. Ask about minimum spend, room block terms and attrition, and what is included in day meeting packages.",
+        ],
+      },
+      {
+        heading: "Questions to settle before you choose",
+        paragraphs: [
+          "How many attendees, and do they share rooms? How many hours of meetings a day, and in what format? Will you hold off-site dinners or a desert evening? Are there accessibility needs? What season are you traveling in, and does the venue have heating or cooling for that time of year? The answers usually point clearly to one venue type, and a local partner can then shortlist properties with current availability.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "What kind of venue is best for a corporate retreat in Marrakech?", answer: "A riad buyout suits small, immersive groups, a villa estate suits self-contained offsites, and a resort suits larger groups that need meeting rooms and services on site." },
+      { question: "Can coaches reach riads in the Marrakech medina?", answer: "Often not. Many medina lanes are too narrow for coaches, so groups usually walk a short way from the nearest drop-off point while porters carry luggage." },
+      { question: "Is Marrakech easy to reach for an international team?", answer: "Yes. Marrakech-Menara Airport handled about 10.2 million passengers in 2025, with connections across Europe and onward links via Casablanca." },
+      { question: "Can we combine a Marrakech retreat with a desert evening?", answer: "Yes. The Agafay Desert is less than an hour from the medina, so a desert dinner or overnight fits easily into a retreat program." },
+    ],
+    internalLinks: [
+      { label: "Executive Retreats & Team Building", href: "/services/executive-retreats-team-building" },
+      { label: "Sample Executive Retreat: Marrakech & Agafay", href: "/programs/executive-retreat-marrakech-agafay" },
+      { label: "Marrakech", href: "/destinations/marrakech" },
+      { label: "Morocco Site Inspection Guide for Planners", href: "/insights/morocco-site-inspection-guide-for-planners" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "Infomédiaire, Marrakech-Menara airport 2025 passenger traffic (ONDA figures)", href: "https://www.infomediaire.net/aeroport-marrakech-menara-10-millions-passagers-2025/" },
+      { label: "UNESCO World Heritage Centre, Medina of Marrakesh", href: "https://whc.unesco.org/en/list/331" },
+      { label: "Fodor's, Agafay", href: "https://www.fodors.com/world/africa-and-middle-east/morocco/marrakesh/neighborhoods/agafay" },
+    ],
+  },
+  {
+    slug: "team-building-activities-marrakech",
+    title: "Team-Building Activities in Marrakech: What Works for Corporate Groups",
+    seoTitle: "Team Building in Marrakech: A Planner's Guide",
+    category: "Planning guides",
+    excerpt: "Team-building ideas for corporate groups in Marrakech, from cooking classes and souk challenges to desert and mountain outings, with safety checks for each.",
+    publishedAt: "2026-12-25",
+    body: [],
+    heroImage: "/insights/team-building-activities-marrakech.webp",
+    heroAlt: "Graphic grouping Marrakech team-building activities into city, desert and mountain categories, with a safety checklist beside them",
+    heroCaption: "Illustration only, not a specific supplier or program.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "The team-building activities that work best in Marrakech are the ones that use the place: hands-on cooking and craft workshops, guided challenges in the medina, and outings to the nearby Agafay Desert or the Atlas foothills. Match each activity to your group's fitness, the season and the goal of the session, and check every supplier's insurance, licensing and safety practices before you book, especially for motorized and aerial activities.",
+        ],
+      },
+      {
+        heading: "In the city: workshops and challenges",
+        paragraphs: [
+          "Cooking classes, where small teams shop for ingredients and prepare a shared meal, work for almost any group and need little physical effort. Craft sessions with local artisans, such as pottery, calligraphy or leather, give teams something to make together and take home.",
+          "A guided medina challenge, with teams solving clues as they move through the souks, builds communication and gives first-time visitors a confident introduction to the old city. Use local guides, keep teams small, set a clear meeting point and time, and brief attendees on bargaining etiquette and respectful photography.",
+        ],
+      },
+      {
+        heading: "In the desert: Agafay outings",
+        paragraphs: [
+          "The Agafay Desert is a stony landscape less than an hour from the medina, which makes it practical for a half-day activity followed by dinner. Common options include guided walks, camel rides, quad or buggy convoys and sunset sessions with the Atlas Mountains on the horizon. For motorized activities, ask about vehicle maintenance, helmets and safety briefings, guide ratios and driver age and license rules, and offer a non-driving alternative for attendees who prefer it.",
+        ],
+      },
+      {
+        heading: "Hot-air balloon flights: check the operator",
+        paragraphs: [
+          "Sunrise balloon flights near Marrakech are popular with incentive groups, but treat them as a regulated aviation activity. In May 2025, Morocco's Ministry of Transport and Logistics revoked the licenses of two balloon operators near Marrakech and suspended others, citing flights without legal authorization and breaches of altitude limits. Ask any operator for proof of current authorization, confirm it is not suspended, and ask how it manages weather cancellations and refunds.",
+        ],
+      },
+      {
+        heading: "In the mountains: walks and village visits",
+        paragraphs: [
+          "The Atlas foothills offer guided walks at different levels, picnic lunches and visits to mountain villages. Mountain outings suit groups that want fresh air and conversation rather than competition. Check walking times and terrain against your group's fitness, plan for cooler temperatures than in the city, and work with guides who know the area and the local communities.",
+        ],
+      },
+      {
+        heading: "Choosing activities that fit the group",
+        paragraphs: [
+          "Start with the purpose: celebration, collaboration, leadership development or rest. Offer choices so no one feels pushed into an activity, schedule active sessions for cooler parts of the day, especially from late June to early September when Marrakech averages highs above 34°C (93°F), and leave free time. A good program mixes one shared signature activity with smaller optional tracks.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "What are good team-building activities in Marrakech?", answer: "Cooking classes, artisan workshops, guided medina challenges, Agafay Desert outings and Atlas foothill walks all work well for corporate groups." },
+      { question: "Are hot-air balloon rides in Marrakech safe for groups?", answer: "Choose an operator with current authorization. In May 2025, Morocco's transport ministry revoked or suspended several operators near Marrakech over safety and licensing violations." },
+      { question: "How far is the Agafay Desert from Marrakech?", answer: "Less than an hour's drive from the medina, which makes it suitable for half-day activities and evening events." },
+      { question: "What team-building suits mixed fitness levels?", answer: "Cooking classes, craft workshops and gentle guided walks work for most groups. Offer optional tracks for more active attendees." },
+    ],
+    internalLinks: [
+      { label: "Executive Retreats & Team Building", href: "/services/executive-retreats-team-building" },
+      { label: "Agafay Desert", href: "/destinations/agafay-desert" },
+      { label: "Atlas Mountains", href: "/destinations/atlas-mountains" },
+      { label: "Safety & Risk Management", href: "/safety-risk-management" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "Bladi.net, Morocco revokes hot air balloon licenses in Marrakech over safety violations (May 2025)", href: "https://en.bladi.net/morocco-revokes-hot-air-balloon-licenses-marrakech-over-safety-violations,114943.html" },
+      { label: "Fodor's, Agafay", href: "https://www.fodors.com/world/africa-and-middle-east/morocco/marrakesh/neighborhoods/agafay" },
+      { label: "WeatherSpark, Climate and average weather year round in Marrakesh", href: "https://weatherspark.com/y/32742/Average-Weather-in-Marrakesh-Morocco-Year-Round" },
+    ],
+  },
+  {
+    slug: "agafay-desert-corporate-events",
+    title: "Agafay Desert Events: What Planners Should Know Before Booking",
+    seoTitle: "Agafay Desert Events: A Planner's Guide",
+    category: "Planning guides",
+    excerpt: "What to know before booking a corporate dinner, gala or overnight in the Agafay Desert near Marrakech: terrain, transfers, seasons, power and safety.",
+    publishedAt: "2026-12-25",
+    body: [],
+    heroImage: "/insights/agafay-desert-corporate-events.webp",
+    heroAlt: "Planning graphic for an Agafay Desert evening event showing transfer time from Marrakech, terrain, temperature by season and an event checklist",
+    heroCaption: "Illustration only, not a specific camp or venue.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "The Agafay Desert gives groups a desert setting less than an hour from Marrakech's medina, without the long transfers a Sahara trip requires. It is a stony, rolling landscape rather than sand dunes, with the High Atlas Mountains on the horizon. It works well for sunset receptions, gala dinners, award evenings and one-night camp stays. Plan transfers, lighting, power, weather cover and evening temperatures in detail, because everything comes in from outside.",
+        ],
+      },
+      {
+        heading: "Agafay or the Sahara?",
+        paragraphs: [
+          "Choose Agafay when the program is based in Marrakech and the desert is one evening or one night of it. Choose the Sahara dunes when the desert is the heart of the trip and the group can absorb long road or air transfers in each direction. Set expectations clearly: attendees who picture tall sand dunes should know that Agafay's beauty is its open stony plateau, wide views and mountain backdrop.",
+        ],
+      },
+      {
+        heading: "Transfers and timing",
+        paragraphs: [
+          "Plan transfers by vehicle, not headcount. Coaches may not reach every camp, so the last stretch can need 4x4 vehicles or shuttles. Allow time for loading, and schedule arrival before sunset so guests see the landscape in daylight. Plan the return for late evening with clear departure times, a few early-return seats for those who want them, and lighting at the boarding point.",
+        ],
+      },
+      {
+        heading: "Seasons and temperatures",
+        paragraphs: [
+          "Evenings in the desert are cooler than in the city. In winter, Marrakech averages lows near 7°C (44°F) in January, and open desert nights can feel colder, so plan heaters, blankets and enclosed tent space. In the hot season, from late June to early September, daytime activities need shade and water, and evening events become the main draw. Ask each camp whether it operates in summer and what cooling it offers.",
+        ],
+      },
+      {
+        heading: "Power, production and facilities",
+        paragraphs: [
+          "Ask how the venue provides power for lighting, sound and catering, whether generators are on site and who supplies backup. Confirm restroom facilities for your headcount, catering kitchen arrangements, wind protection for stages and tables, and where vehicles park. For awards or speeches, plan staging and sound that work outdoors and a covered alternative if wind picks up.",
+        ],
+      },
+      {
+        heading: "Safety and responsible use",
+        paragraphs: [
+          "Map the site at night: walkways, steps, lighting and the route to vehicles. Confirm first-aid cover and the nearest medical facility, and brief guests on staying within lit areas. If the program includes quads, buggies or camel rides, check operator safety practices separately. Ask camps how they handle waste and water, keep noise within agreed hours, and respect nearby villages.",
+        ],
+      },
+    ],
+    faqs: [
+      { question: "How far is the Agafay Desert from Marrakech?", answer: "Less than an hour's drive from the medina, which makes it practical for an evening event or a single overnight." },
+      { question: "Does the Agafay Desert have sand dunes?", answer: "No. Agafay is a stony, rolling desert with views of the High Atlas. For tall sand dunes, groups travel much farther, to the Sahara." },
+      { question: "Is Agafay cold at night?", answer: "It can be, especially from November to March. Plan heaters, blankets and enclosed tent space for winter evenings." },
+      { question: "Can we hold a gala dinner in the Agafay Desert?", answer: "Yes. Many camps host dinners and receptions. Confirm transfers, power, lighting, restrooms and a weather backup before you book." },
+    ],
+    internalLinks: [
+      { label: "Agafay Desert", href: "/destinations/agafay-desert" },
+      { label: "Sahara Desert", href: "/destinations/sahara-desert" },
+      { label: "Corporate Events & Production", href: "/services/corporate-events-production" },
+      { label: "Sample Executive Retreat: Marrakech & Agafay", href: "/programs/executive-retreat-marrakech-agafay" },
+      { label: "Request a Proposal", href: "/request-proposal" },
+    ],
+    sources: [
+      { label: "Fodor's, Agafay", href: "https://www.fodors.com/world/africa-and-middle-east/morocco/marrakesh/neighborhoods/agafay" },
+      { label: "WeatherSpark, Climate and average weather year round in Marrakesh", href: "https://weatherspark.com/y/32742/Average-Weather-in-Marrakesh-Morocco-Year-Round" },
+    ],
+  },
 ];
 
 export function getInsightBySlug(slug: string) {

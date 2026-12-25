@@ -14,6 +14,8 @@ export const metadata: Metadata = {
       "Stories and practical notes from the Morocco Events team on meetings, incentives, weddings and tailor-made travel in Morocco.",
     path: "/blog",
   }),
+  // /blog lists the same articles as /insights, so point search engines to /insights.
+  alternates: { canonical: "/insights" },
 };
 
 function formatDate(iso: string): string {

@@ -16,7 +16,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/case-studies",
     "/planner-resources",
     "/insights",
-    "/blog",
     "/safety-risk-management",
     "/sustainability",
     "/north-america",
