@@ -46,6 +46,12 @@ describe("insight articles SEO", () => {
       it("has a hero image file and alt text when an image is set", () => {
         if (!article.heroImage) return;
         expect(article.heroAlt).toBeTruthy();
+        if (article.heroImage.startsWith("https://")) {
+          // Remote photos must come from the allowed host and carry a credit.
+          expect(article.heroImage.startsWith("https://images.pexels.com/photos/")).toBe(true);
+          expect(article.heroCredit?.name).toBeTruthy();
+          return;
+        }
         expect(existsSync(path.join(process.cwd(), "public", article.heroImage))).toBe(true);
       });
 

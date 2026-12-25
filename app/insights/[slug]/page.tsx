@@ -51,7 +51,9 @@ export default function InsightArticlePage({ params }: { params: { slug: string 
     mainEntityOfPage: `${business.siteUrl}/insights/${article.slug}`,
     author: { "@type": "Organization", name: business.shortName, url: business.siteUrl },
     publisher: { "@type": "Organization", name: business.shortName, url: business.siteUrl },
-    ...(article.heroImage ? { image: `${business.siteUrl}${article.heroImage}` } : {}),
+    ...(article.heroImage
+      ? { image: article.heroImage.startsWith("http") ? article.heroImage : `${business.siteUrl}${article.heroImage}` }
+      : {}),
   };
 
   return (
@@ -81,7 +83,17 @@ export default function InsightArticlePage({ params }: { params: { slug: string 
               className="h-auto w-full rounded"
             />
             <figcaption className="mt-2 text-xs text-ink-soft">
-              {article.heroCaption || "Illustration only, not a real venue or program."}
+              {article.heroCredit ? (
+                <>
+                  {article.heroCaption ? `${article.heroCaption} ` : ""}Photo:{" "}
+                  <a href={article.heroCredit.url} target="_blank" rel="noopener noreferrer" className="underline">
+                    {article.heroCredit.name}
+                  </a>{" "}
+                  on {article.heroCredit.source}
+                </>
+              ) : (
+                article.heroCaption || "Illustration only, not a real venue or program."
+              )}
             </figcaption>
           </figure>
         )}

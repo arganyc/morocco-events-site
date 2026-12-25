@@ -11,6 +11,8 @@ export type InsightArticle = {
   heroImage?: string;
   heroAlt?: string;
   heroCaption?: string;
+  /** Photographer credit for a licensed photo, shown under the hero image. */
+  heroCredit?: { name: string; url: string; source: string };
   sections?: { heading: string; paragraphs: string[] }[];
   faqs?: { question: string; answer: string }[];
   internalLinks?: { label: string; href: string }[];
@@ -32,6 +34,9 @@ export const insightArticles: InsightArticle[] = [
     excerpt:
       "A practical checklist for vetting a destination management company in Morocco — insurance, references, response time, and operational depth.",
     publishedAt: "2026-08-01",
+    heroImage: "https://images.pexels.com/photos/36871952/pexels-photo-36871952.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "The minaret of the Koutoubia Mosque in Marrakech under a blue sky",
+    heroCredit: { name: "Zak H", url: "https://www.pexels.com/photo/koutoubia-mosque-tower-in-marrakesh-under-blue-sky-36871952/", source: "Pexels" },
     body: [
       "Choosing a destination management company from abroad is inherently harder than choosing a local vendor — you can't easily visit the office or ask a colleague for a reference. That makes the vetting questions you ask upfront more important than they would be for a domestic booking.",
       "Start with operational depth: does the company contract directly with hotels, transport, and production vendors, or subcontract through another agency? Direct contracting usually means faster proposal turnaround and clearer accountability if something goes wrong on the ground.",
@@ -48,6 +53,9 @@ export const insightArticles: InsightArticle[] = [
     excerpt:
       "How far in advance to start planning a 50–150 person incentive program in Morocco, and what happens at each stage.",
     publishedAt: "2026-08-01",
+    heroImage: "https://images.pexels.com/photos/37644991/pexels-photo-37644991.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "People and vendors in Jemaa el-Fna square in Marrakech on a sunny day",
+    heroCredit: { name: "Margo Evardson", url: "https://www.pexels.com/photo/busy-marrakesh-market-on-a-sunny-day-37644991/", source: "Pexels" },
     body: [
       "Incentive programs of 50–150 guests generally benefit from a longer runway than a domestic program of the same size, mainly because of hotel room-block negotiation and international group air coordination.",
       "A workable timeline starts with a destination and rough date range roughly nine to twelve months out, allowing time for a detailed proposal, a site inspection if the budget allows it, and contracting with hotels before their group inventory fills for peak season.",
@@ -61,9 +69,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "What to inspect, measure, photograph and get in writing on a Morocco site visit, so proposals can be compared before you contract.",
     publishedAt: "2026-12-16",
+    heroImage: "https://images.pexels.com/photos/37834413/pexels-photo-37834413.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "A Marrakech courtyard with woven chairs, a carved wooden screen and mosaic tiles",
+    heroCredit: { name: "Margo Evardson", url: "https://www.pexels.com/photo/marrakesh-courtyard-with-mosaic-decor-37834413/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/morocco-site-inspection-guide-for-planners.webp",
-    heroAlt: "Illustration of a planner measuring a generic Moroccan-inspired courtyard venue during a site inspection",
     sections: [
       {
         heading: "The short answer",
@@ -139,9 +148,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "How to plan accessibility, dietary and religious requirements for a Morocco group by verifying each property and route, not assuming.",
     publishedAt: "2026-12-16",
+    heroImage: "https://images.pexels.com/photos/31560015/pexels-photo-31560015.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "People walking through a historic stone archway on a street in Rabat",
+    heroCredit: { name: "M R L", url: "https://www.pexels.com/photo/historic-archway-in-rabat-with-people-strolling-31560015/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/accessible-and-inclusive-group-travel-morocco.webp",
-    heroAlt: "Illustration of travelers, including a wheelchair user on a ramp, arriving at a generic Moroccan-inspired courtyard",
     sections: [
       {
         heading: "The short answer",
@@ -216,9 +226,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "A planning framework for university, alumni and nonprofit groups in Morocco: academic framing, heritage routing, pacing and group care.",
     publishedAt: "2026-12-16",
+    heroImage: "https://images.pexels.com/photos/38112312/pexels-photo-38112312.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "The traditional leather tanneries of Fes, with workers among the dye pits",
+    heroCredit: { name: "Ramon Karolan", url: "https://www.pexels.com/photo/traditional-tanneries-in-fes-morocco-38112312/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/educational-and-alumni-travel-morocco-planning.webp",
-    heroAlt: "Illustration of a small study group with notebooks listening to a guide in a generic Moroccan medina lane",
     sections: [
       {
         heading: "The short answer",
@@ -295,10 +306,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "Passport validity, visa-free stays, vaccinations and currency rules for U.S. citizens entering Morocco, turned into a checklist for group planners.",
     publishedAt: "2026-12-17",
+    heroImage: "https://images.pexels.com/photos/30362133/pexels-photo-30362133.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "High-angle view of the Casablanca skyline under a blue sky",
+    heroCredit: { name: "Aymane Hanni", url: "https://www.pexels.com/photo/panoramic-view-of-casablanca-urban-skyline-30362133/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/morocco-entry-requirements-us-group-travelers.webp",
-    heroAlt: "Checklist graphic of Morocco entry requirements for U.S. travelers: passport validity, blank pages, visa, vaccinations and currency",
-    heroCaption: "Summary of the U.S. Department of State's Morocco entry guidance as of December 2026. Recheck before travel.",
     sections: [
       {
         heading: "The short answer",
@@ -371,10 +382,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "Expected Ramadan 2027 dates, how Morocco confirms them, and how to schedule meetings, meals and activities respectfully during the holy month.",
     publishedAt: "2026-12-17",
+    heroImage: "https://images.pexels.com/photos/25255090/pexels-photo-25255090.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "Blue and black Moroccan lanterns displayed outdoors",
+    heroCredit: { name: "Diego F. Parra", url: "https://www.pexels.com/photo/lanterns-close-up-25255090/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/planning-corporate-events-morocco-ramadan.webp",
-    heroAlt: "Timeline graphic showing Ramadan 2027 expected to start about February 8 and Eid al-Fitr about March 10",
-    heroCaption: "Expected dates from published astronomical forecasts. Morocco confirms each date by moon sighting.",
     sections: [
       {
         heading: "The short answer",
@@ -446,10 +457,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Destination guides",
     excerpt: "How Marrakech, Casablanca and Rabat compare for conferences and meetings, by air access, rail links, venue style and the kind of program each suits.",
     publishedAt: "2026-12-17",
+    heroImage: "https://images.pexels.com/photos/30532036/pexels-photo-30532036.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "A street in Rabat with historic walls and the coast in the background",
+    heroCredit: { name: "MAG Photography", url: "https://www.pexels.com/photo/rabat-cityscape-with-coastal-background-30532036/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/marrakech-casablanca-rabat-conference-city.webp",
-    heroAlt: "Comparison graphic of Marrakech, Casablanca and Rabat with airport codes and the programs each city suits",
-    heroCaption: "A summary of the comparison in this guide.",
     sections: [
       {
         heading: "The short answer",
@@ -519,10 +530,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "Which North American gateways connect to Casablanca, how group air bookings work, and how to plan arrival windows and transfers for a Morocco program.",
     publishedAt: "2026-12-17",
+    heroImage: "https://images.pexels.com/photos/14400667/pexels-photo-14400667.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "An airplane wing above the clouds, seen through a passenger window",
+    heroCredit: { name: "Amar Preciado", url: "https://www.pexels.com/photo/flying-airplane-wing-behind-window-in-sky-14400667/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/group-air-travel-north-america-to-morocco.webp",
-    heroAlt: "Route diagram from New York, Washington, Miami, Toronto, Montreal and Los Angeles to Casablanca, then onward to Marrakech, Fez, Tangier and Agadir",
-    heroCaption: "Gateways as reported through 2026. Check current schedules before contracting.",
     sections: [
       {
         heading: "The short answer",
@@ -588,10 +599,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "The eight things a Morocco event RFP should cover, from group profile and dates to budget and decision timeline, so you get comparable proposals back.",
     publishedAt: "2026-12-17",
+    heroImage: "https://images.pexels.com/photos/30906051/pexels-photo-30906051.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "A silver Moroccan teapot and tea glasses with fresh mint on a patterned carpet",
+    heroCredit: { name: "Moussa Idrissi", url: "https://www.pexels.com/photo/traditional-moroccan-mint-tea-set-on-ornate-carpet-30906051/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/how-to-write-morocco-event-rfp.webp",
-    heroAlt: "Graphic listing eight sections of a Morocco event RFP, from organization and purpose to deadline and decision process",
-    heroCaption: "The eight RFP sections covered in this guide.",
     sections: [
       {
         heading: "The short answer",
@@ -938,10 +949,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "Month-by-month guidance on Morocco's seasons for meetings, incentives and retreats: heat, cool nights, rain, Ramadan and what each means for your program.",
     publishedAt: "2026-12-25",
+    heroImage: "https://images.pexels.com/photos/36909829/pexels-photo-36909829.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "Green fields near Marrakech with the snow-capped Atlas Mountains behind",
+    heroCredit: { name: "mouad simou", url: "https://www.pexels.com/photo/scenic-landscape-with-atlas-mountains-in-morocco-36909829/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/best-time-for-group-events-morocco.webp",
-    heroAlt: "Chart of Marrakech seasons by month: cool season from mid-November to early March, hot season from late June to early September, and the spring and autumn windows in between",
-    heroCaption: "Illustration based on Marrakech climate averages. Coastal and mountain areas differ.",
     sections: [
       {
         heading: "The short answer",
@@ -1008,10 +1019,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "The line items that shape a Morocco incentive budget, from air and hotels to taxes, activities and contingency, plus ways to protect the guest experience.",
     publishedAt: "2026-12-25",
+    heroImage: "https://images.pexels.com/photos/35787268/pexels-photo-35787268.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "Baskets of colorful spices at a market in Marrakech",
+    heroCredit: { name: "Margo Evardson", url: "https://www.pexels.com/photo/vibrant-spice-display-in-marrakesh-market-35787268/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/morocco-incentive-trip-budget.webp",
-    heroAlt: "Diagram of the main cost lines in a Morocco incentive budget: air, accommodation, food and beverage, ground transport, activities, production, staffing, taxes and contingency",
-    heroCaption: "Illustration of typical budget lines. Actual shares vary by program.",
     sections: [
       {
         heading: "The short answer",
@@ -1078,10 +1089,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "How to choose between a medina riad buyout, a Palmeraie villa estate and a full-service resort for a Marrakech corporate retreat or leadership offsite.",
     publishedAt: "2026-12-25",
+    heroImage: "https://images.pexels.com/photos/18884372/pexels-photo-18884372.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "A swimming pool framed by palm trees and gardens",
+    heroCredit: { name: "Moussa Idrissi", url: "https://www.pexels.com/photo/swimming-pool-in-a-tropical-resort-18884372/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/corporate-retreat-marrakech-venue-types.webp",
-    heroAlt: "Comparison graphic of three Marrakech retreat venue types: medina riad, villa estate and full-service resort, with typical group size and strengths for each",
-    heroCaption: "Illustration only, not a specific venue.",
     sections: [
       {
         heading: "The short answer",
@@ -1147,10 +1158,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "Team-building ideas for corporate groups in Marrakech, from cooking classes and souk challenges to desert and mountain outings, with safety checks for each.",
     publishedAt: "2026-12-25",
+    heroImage: "https://images.pexels.com/photos/28076410/pexels-photo-28076410.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "A group on quad bikes crossing the Agafay Desert near Marrakech",
+    heroCredit: { name: "Luigi Maggio", url: "https://www.pexels.com/photo/quad-inagafay-28076410/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/team-building-activities-marrakech.webp",
-    heroAlt: "Graphic grouping Marrakech team-building activities into city, desert and mountain categories, with a safety checklist beside them",
-    heroCaption: "Illustration only, not a specific supplier or program.",
     sections: [
       {
         heading: "The short answer",
@@ -1216,10 +1227,10 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "What to know before booking a corporate dinner, gala or overnight in the Agafay Desert near Marrakech: terrain, transfers, seasons, power and safety.",
     publishedAt: "2026-12-25",
+    heroImage: "https://images.pexels.com/photos/25447708/pexels-photo-25447708.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "Chairs on the terrace of a desert camp in Morocco, looking over stony hills",
+    heroCredit: { name: "Chai Carabuena", url: "https://www.pexels.com/photo/terrace-in-a-desert-glamping-camp-in-morocco-25447708/", source: "Pexels" },
     body: [],
-    heroImage: "/insights/agafay-desert-corporate-events.webp",
-    heroAlt: "Planning graphic for an Agafay Desert evening event showing transfer time from Marrakech, terrain, temperature by season and an event checklist",
-    heroCaption: "Illustration only, not a specific camp or venue.",
     sections: [
       {
         heading: "The short answer",
