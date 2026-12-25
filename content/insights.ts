@@ -34,9 +34,9 @@ export const insightArticles: InsightArticle[] = [
     excerpt:
       "A practical checklist for vetting a destination management company in Morocco — insurance, references, response time, and operational depth.",
     publishedAt: "2026-08-01",
-    heroImage: "https://images.pexels.com/photos/36871952/pexels-photo-36871952.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "The minaret of the Koutoubia Mosque in Marrakech under a blue sky",
-    heroCredit: { name: "Zak H", url: "https://www.pexels.com/photo/koutoubia-mosque-tower-in-marrakesh-under-blue-sky-36871952/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/5504460/pexels-photo-5504460.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "Blue and yellow painted arches and carved woodwork around a Moroccan palace courtyard",
+    heroCredit: { name: "Mike van Schoonderwalt", url: "https://www.pexels.com/photo/traditional-architecture-elements-5504460/", source: "Pexels" },
     body: [
       "Choosing a destination management company from abroad is inherently harder than choosing a local vendor — you can't easily visit the office or ask a colleague for a reference. That makes the vetting questions you ask upfront more important than they would be for a domestic booking.",
       "Start with operational depth: does the company contract directly with hotels, transport, and production vendors, or subcontract through another agency? Direct contracting usually means faster proposal turnaround and clearer accountability if something goes wrong on the ground.",
@@ -53,9 +53,9 @@ export const insightArticles: InsightArticle[] = [
     excerpt:
       "How far in advance to start planning a 50–150 person incentive program in Morocco, and what happens at each stage.",
     publishedAt: "2026-08-01",
-    heroImage: "https://images.pexels.com/photos/37644991/pexels-photo-37644991.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "People and vendors in Jemaa el-Fna square in Marrakech on a sunny day",
-    heroCredit: { name: "Margo Evardson", url: "https://www.pexels.com/photo/busy-marrakesh-market-on-a-sunny-day-37644991/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/5435195/pexels-photo-5435195.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "A garden of palms and cactus beside a cobalt-blue building",
+    heroCredit: { name: "Nicole Densmoor", url: "https://www.pexels.com/photo/a-garden-full-of-cactus-plants-near-a-blue-house-5435195/", source: "Pexels" },
     body: [
       "Incentive programs of 50–150 guests generally benefit from a longer runway than a domestic program of the same size, mainly because of hotel room-block negotiation and international group air coordination.",
       "A workable timeline starts with a destination and rough date range roughly nine to twelve months out, allowing time for a detailed proposal, a site inspection if the budget allows it, and contracting with hotels before their group inventory fills for peak season.",
@@ -69,9 +69,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "What to inspect, measure, photograph and get in writing on a Morocco site visit, so proposals can be compared before you contract.",
     publishedAt: "2026-12-16",
-    heroImage: "https://images.pexels.com/photos/37834413/pexels-photo-37834413.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "A Marrakech courtyard with woven chairs, a carved wooden screen and mosaic tiles",
-    heroCredit: { name: "Margo Evardson", url: "https://www.pexels.com/photo/marrakesh-courtyard-with-mosaic-decor-37834413/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/5208318/pexels-photo-5208318.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "An ornate doorway with carved stucco arches, zellige tilework and hanging lanterns",
+    heroCredit: { name: "Alberto Capparelli", url: "https://www.pexels.com/photo/white-and-brown-concrete-building-5208318/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -148,9 +148,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "How to plan accessibility, dietary and religious requirements for a Morocco group by verifying each property and route, not assuming.",
     publishedAt: "2026-12-16",
-    heroImage: "https://images.pexels.com/photos/31560015/pexels-photo-31560015.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "People walking through a historic stone archway on a street in Rabat",
-    heroCredit: { name: "M R L", url: "https://www.pexels.com/photo/historic-archway-in-rabat-with-people-strolling-31560015/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/19084081/pexels-photo-19084081.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "The sandstone walls of the coastal citadel in Rabat, with white houses above",
+    heroCredit: { name: "Jean Marc Bonnel", url: "https://www.pexels.com/photo/sandstone-walls-of-the-citadel-on-the-coast-of-rabat-19084081/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -226,9 +226,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "A planning framework for university, alumni and nonprofit groups in Morocco: academic framing, heritage routing, pacing and group care.",
     publishedAt: "2026-12-16",
-    heroImage: "https://images.pexels.com/photos/38112312/pexels-photo-38112312.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "The traditional leather tanneries of Fes, with workers among the dye pits",
-    heroCredit: { name: "Ramon Karolan", url: "https://www.pexels.com/photo/traditional-tanneries-in-fes-morocco-38112312/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/6441048/pexels-photo-6441048.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "The carved courtyard and reflecting pool of a historic madrasa in Morocco",
+    heroCredit: { name: "Piotr Arnoldes", url: "https://www.pexels.com/photo/courtyard-with-pool-of-aged-islamic-college-in-morocco-6441048/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -306,9 +306,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "Passport validity, visa-free stays, vaccinations and currency rules for U.S. citizens entering Morocco, turned into a checklist for group planners.",
     publishedAt: "2026-12-17",
-    heroImage: "https://images.pexels.com/photos/30362133/pexels-photo-30362133.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "High-angle view of the Casablanca skyline under a blue sky",
-    heroCredit: { name: "Aymane Hanni", url: "https://www.pexels.com/photo/panoramic-view-of-casablanca-urban-skyline-30362133/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/6095564/pexels-photo-6095564.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "An earthen fortified village rising above a green desert valley in Morocco",
+    heroCredit: { name: "Ramon Perucho", url: "https://www.pexels.com/photo/ancient-city-on-desert-6095564/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -382,9 +382,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "Expected Ramadan 2027 dates, how Morocco confirms them, and how to schedule meetings, meals and activities respectfully during the holy month.",
     publishedAt: "2026-12-17",
-    heroImage: "https://images.pexels.com/photos/25255090/pexels-photo-25255090.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "Blue and black Moroccan lanterns displayed outdoors",
-    heroCredit: { name: "Diego F. Parra", url: "https://www.pexels.com/photo/lanterns-close-up-25255090/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/28221507/pexels-photo-28221507.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "Glowing patterned lanterns hanging together",
+    heroCredit: { name: "Carolina Basi", url: "https://www.pexels.com/photo/a-variety-of-lamps-with-different-patterns-hanging-28221507/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -457,9 +457,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Destination guides",
     excerpt: "How Marrakech, Casablanca and Rabat compare for conferences and meetings, by air access, rail links, venue style and the kind of program each suits.",
     publishedAt: "2026-12-17",
-    heroImage: "https://images.pexels.com/photos/30532036/pexels-photo-30532036.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "A street in Rabat with historic walls and the coast in the background",
-    heroCredit: { name: "MAG Photography", url: "https://www.pexels.com/photo/rabat-cityscape-with-coastal-background-30532036/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/30411801/pexels-photo-30411801.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "Hassan Tower in Rabat under a clear blue sky",
+    heroCredit: { name: "Moussa Idrissi", url: "https://www.pexels.com/photo/hassan-tower-under-a-clear-blue-sky-in-rabat-30411801/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -530,9 +530,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "Which North American gateways connect to Casablanca, how group air bookings work, and how to plan arrival windows and transfers for a Morocco program.",
     publishedAt: "2026-12-17",
-    heroImage: "https://images.pexels.com/photos/14400667/pexels-photo-14400667.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "An airplane wing above the clouds, seen through a passenger window",
-    heroCredit: { name: "Amar Preciado", url: "https://www.pexels.com/photo/flying-airplane-wing-behind-window-in-sky-14400667/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/18487344/pexels-photo-18487344.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "A blue-painted lane and stairway in Chefchaouen decorated with pottery",
+    heroCredit: { name: "Christophe RASCLE", url: "https://www.pexels.com/photo/blue-building-in-an-old-town-18487344/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -599,9 +599,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "The eight things a Morocco event RFP should cover, from group profile and dates to budget and decision timeline, so you get comparable proposals back.",
     publishedAt: "2026-12-17",
-    heroImage: "https://images.pexels.com/photos/30906051/pexels-photo-30906051.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "A silver Moroccan teapot and tea glasses with fresh mint on a patterned carpet",
-    heroCredit: { name: "Moussa Idrissi", url: "https://www.pexels.com/photo/traditional-moroccan-mint-tea-set-on-ornate-carpet-30906051/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/7391598/pexels-photo-7391598.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "A tea room with carved wood ceilings, zellige walls and a lantern in a Moroccan medina",
+    heroCredit: { name: "Abdelmoughit LAHBABI", url: "https://www.pexels.com/photo/tea-room-moorish-decor-in-medina-7391598/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -949,9 +949,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "Month-by-month guidance on Morocco's seasons for meetings, incentives and retreats: heat, cool nights, rain, Ramadan and what each means for your program.",
     publishedAt: "2026-12-25",
-    heroImage: "https://images.pexels.com/photos/36909829/pexels-photo-36909829.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "Green fields near Marrakech with the snow-capped Atlas Mountains behind",
-    heroCredit: { name: "mouad simou", url: "https://www.pexels.com/photo/scenic-landscape-with-atlas-mountains-in-morocco-36909829/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/33662300/pexels-photo-33662300.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "The snow-capped Atlas Mountains under a blue sky",
+    heroCredit: { name: "Alexis Leandro Jeria Bocca", url: "https://www.pexels.com/photo/snow-capped-atlas-mountains-under-blue-sky-33662300/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -1019,9 +1019,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "The line items that shape a Morocco incentive budget, from air and hotels to taxes, activities and contingency, plus ways to protect the guest experience.",
     publishedAt: "2026-12-25",
-    heroImage: "https://images.pexels.com/photos/35787268/pexels-photo-35787268.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "Baskets of colorful spices at a market in Marrakech",
-    heroCredit: { name: "Margo Evardson", url: "https://www.pexels.com/photo/vibrant-spice-display-in-marrakesh-market-35787268/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/38785627/pexels-photo-38785627.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "Historic ramparts and cannons overlooking the sea in Essaouira",
+    heroCredit: { name: "Msaidi Art", url: "https://www.pexels.com/photo/historic-fort-and-cannons-in-essaouira-morocco-38785627/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -1089,9 +1089,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "How to choose between a medina riad buyout, a Palmeraie villa estate and a full-service resort for a Marrakech corporate retreat or leadership offsite.",
     publishedAt: "2026-12-25",
-    heroImage: "https://images.pexels.com/photos/18884372/pexels-photo-18884372.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "A swimming pool framed by palm trees and gardens",
-    heroCredit: { name: "Moussa Idrissi", url: "https://www.pexels.com/photo/swimming-pool-in-a-tropical-resort-18884372/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/10573397/pexels-photo-10573397.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "A riad courtyard with a turquoise pool, arches and potted plants",
+    heroCredit: { name: "Zakaria HANIF", url: "https://www.pexels.com/photo/courtyard-with-a-pool-in-riad-maktoub-hotel-ajt-bin-haddu-morocco-10573397/", source: "Pexels" },
     body: [],
     sections: [
       {
@@ -1158,9 +1158,9 @@ export const insightArticles: InsightArticle[] = [
     category: "Planning guides",
     excerpt: "Team-building ideas for corporate groups in Marrakech, from cooking classes and souk challenges to desert and mountain outings, with safety checks for each.",
     publishedAt: "2026-12-25",
-    heroImage: "https://images.pexels.com/photos/28076410/pexels-photo-28076410.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
-    heroAlt: "A group on quad bikes crossing the Agafay Desert near Marrakech",
-    heroCredit: { name: "Luigi Maggio", url: "https://www.pexels.com/photo/quad-inagafay-28076410/", source: "Pexels" },
+    heroImage: "https://images.pexels.com/photos/8428013/pexels-photo-8428013.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    heroAlt: "A guide leading camels across golden sand dunes",
+    heroCredit: { name: "Sergey Pesterev", url: "https://www.pexels.com/photo/person-leading-camels-in-the-desert-during-daytime-8428013/", source: "Pexels" },
     body: [],
     sections: [
       {
